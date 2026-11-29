@@ -1,14 +1,17 @@
-# Polymarket Quantitative System Engineering — V2.0
-批准日期：2026-11-27（America/Guayaquil）。项目负责人已批准章程、路线、角色、文档与 Issue 规范、离线安全原则、归档及 M0 Day 1。
+# Polymarket Quantitative System Engineering — V3.0
+2026-11-29：负责人传达目标调整，交付优先，取代 V2.0 的 Learning First。历史章程及实验记录保留在 Git 历史中。
 
-## 目标
-通过真实 Go 系统学习架构、静态与动态分析、Benchmark、并发及可靠性。优先级：学习、正确性与安全、可复现性、性能、可维护性、策略表现。交易收益不是当前验收指标；方向性策略不等同于无风险套利。
+## 目标与优先级
+尽快完成代码核查、必要修复及隔离环境模拟上线；基于可信市场数据与模拟结果验证策略有效性和执行可靠性，达到可提交实盘就绪评审的标准。优先级：资金与合规安全、交易正确性、模拟可用性、策略证据、可靠性与延迟、维护性。收益不保证；方向性预测不等于无风险套利。
 
-## 原则
-P01 Evidence First；P02 Baseline First；P03 Measure Before Optimize；P04 Single Variable；P05 Reproducibility；P06 功能与性能双重回归；P07 Hot/Cold Path；P08 禁止未经批准的真实交易；P09 独立小 PR；P10 Learning First。
+## 实施原则
+取消强制学习日、课后问答、完整静态审计前置和逐项长篇实验报告。先处理发布阻塞项，按风险排序修复；相关小修复可合并在同一可回滚 PR，策略变更须可归因、保留对照与独立验证。必要的功能、性能、安全回归不可省略。优先复用现有 Docker 环境和测试；正式 Benchmark 仅在性能决策需要时建立，不阻塞模拟上线。
 
-## 角色
-负责人：学习、技术决策、最终验收及合并；ChatGPT：教学、架构、实验设计、独立审查与任务定义；Codex：实施、测试、采集证据及提交 PR。每次实验先教学与思考，再实施、分析、总结。
+## 角色与授权
+负责人：目标、风险预算、发布及实盘授权；ChatGPT：技术审查、风险与验收、任务协调；Claude Code：代码核查、实施、测试、证据及 PR。可自主实施已批准范围内的低风险修复与测试，不擅自扩大资金权限。允许公开行情读取；模拟上线、实盘启用是不同门禁。当前不授权真实资金、订单、撤单、赎回或真实凭证操作；实盘需另行明确批准，且遵守平台规则及适用法律。不绕过地域、身份或平台限制。
 
-## 管理规范
-保留原作者文档。新增 docs/engineering/learning、experiments、adr 与 reports/engineering/baseline、static-analysis、benchmarks、profiling（有实际文件时创建）。Issue 前缀：[LEARN] [AUDIT] [BASELINE] [EXP] [BUG] [SECURITY] [ADR] [DOC]。实验 Issue 必须包含背景、证据、假设、控制变量、范围、测量方法、验收及回滚条件。先查重，再创建；每个 PR 独立审查，负责人批准合并。不直接改 main。
+## 最小交付记录
+Issue/PR 记录问题、范围、变更、测试命令与结果、风险、回滚、SHA；原始证据保留且不覆盖。非阻塞事项进入 backlog。不再要求重复撰写教学材料、逐日学习报告或为每项小改动单独立项。关键安全与策略变更独立审查；不直接修改 main，不自动合并或部署。
+
+## 当前过渡
+#2 永久取消；#3 Docker PoC 报告 PARTIAL；#5 尚待审查；#6、#7 为已知行情兼容性问题；#8 按模拟稳定性影响重新排序。详见 LEARNING_ROADMAP.md（现为交付路线）及 SAFETY_POLICY.md。CURRENT_STATUS.md 由 #5 及后续实施 PR 更新，不能用旧状态覆盖新证据。
