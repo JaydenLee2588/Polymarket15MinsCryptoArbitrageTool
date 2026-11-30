@@ -1,3 +1,6 @@
+> 状态：历史文档，描述 2026-08-07 结算规则变更前的设计。
+> 不作为实施依据。当前依据见 docs/engineering/IMPLEMENTATION_TASKS.md。
+
 # Sniper-C "死鱼策略" 配置字段详解
 
 以下是 `strategy_config_3.yaml` 中 **Sniper-C** 策略各配置字段的详细中文解释。

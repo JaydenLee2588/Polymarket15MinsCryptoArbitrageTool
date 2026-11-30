@@ -1,3 +1,6 @@
+> 状态：历史文档，描述 2026-08-07 结算规则变更前的设计。
+> 不作为实施依据。当前依据见 docs/engineering/IMPLEMENTATION_TASKS.md。
+
 # Polymarket 15分钟加密货币套利工具 - 全面项目介绍
 
 ## 1. 项目概述

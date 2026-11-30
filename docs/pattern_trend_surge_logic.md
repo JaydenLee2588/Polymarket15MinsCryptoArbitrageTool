@@ -1,3 +1,6 @@
+> 状态：历史文档，描述 2026-08-07 结算规则变更前的设计。
+> 不作为实施依据。当前依据见 docs/engineering/IMPLEMENTATION_TASKS.md。
+
 # PatternTrendSurge (单边加速) 判定逻辑文档
 
 ## 核心定义

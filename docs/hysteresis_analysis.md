@@ -1,3 +1,6 @@
+> 状态：历史文档，描述 2026-08-07 结算规则变更前的设计。
+> 不作为实施依据。当前依据见 docs/engineering/IMPLEMENTATION_TASKS.md。
+
 # 迟滞回线（状态机）模式策略分析
 
 ## 1. 执行摘要 (Executive Summary)
