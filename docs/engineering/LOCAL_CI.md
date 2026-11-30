@@ -1,5 +1,7 @@
 # Local-first Go 工程验证（P-01 / Refs #11）
 
+> 2026-11-30 环境决策：[macOS Native-first](DEC_ENV_001_MACOS_NATIVE_FIRST.md)。本文现有 Docker 机制及证据保留为历史实现；P-04 (#57) 增加本机模式，在完成安全审查和批准前不得把直接宿主机执行当作已验收替代方案。
+
 本入口提供可重复、可追溯的本地验证，不启用 GitHub Actions、付费 Runner 或外部 CI/CD 服务。原 Issue #11 和 IMPLEMENTATION_TASKS.md 中「GitHub Actions CI 绿灯」验收保持原文，属于**待负责人最终确认的方案差异**。本地验证不能作为远程 CI 已通过的证据。
 
 ## 执行
