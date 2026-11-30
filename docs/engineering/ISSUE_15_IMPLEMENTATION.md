@@ -1,6 +1,6 @@
 # Issue #15 — B-05 控制面安全封堵
 
-Refs #15。实施：Codex；独立审核：Claude Code（PENDING）；最终验收：项目负责人。
+Refs #15。实施：Codex；Round 1 独立审核：ChatGPT 暂代 Claude（REQUEST_CHANGES / PARTIAL）；Round 2：PENDING；最终验收：项目负责人。
 
 ## 基线与范围
 
@@ -75,3 +75,48 @@ Refs #15。实施：Codex；独立审核：Claude Code（PENDING）；最终验�
 ## 时间与额度
 
 开始：2026-11-29 23:44:37 America/Guayaquil（2026-11-30 04:44:37 UTC）。结束及实际用时见交付消息。任务级 token / 费用 / 精确额度消耗：**UNAVAILABLE**；未产生额外付费服务调用。
+
+## Round 2 整改交接（2026-11-30）
+
+本节更新优先于上文首轮历史状态。来源：[Issue #15 Round 1](https://github.com/JaydenLee2588/Polymarket15MinsCryptoArbitrageTool/issues/15#issuecomment-7269771171)，审核为 ChatGPT 暂代 Claude，REQUEST_CHANGES / PARTIAL；审核基线 `b87de4b77bafe305650ef9fb6bb7a73b9de5e559`，本次没有重新进行全仓架构审计。
+
+| 整改项 | 本轮结果 | 证据 / 限制 |
+|---|---|---|
+| B05-F01 前端 DELETE 兼容性 | 修复完成，针对性测试 PASS | 按钮复用操作码弹窗，空白/取消不发送，DELETE 附 X-Operation-Code，401 明确提示且不刷新统计，成功才刷新；后端鉴权未放宽 |
+| 前端契约及 HTTP 回归 | PASS（脚本契约 + 实际 HTTP）；真实浏览器未执行，覆盖标记 PARTIAL | 实际页面内联脚本经 Node VM 执行，最小 DOM 替身；真实 loopback HTTP / ServeMux / 临时 SQLite；不是浏览器渲染、原生键盘鼠标事件或 E2E 浏览器证据 |
+| B05-F06 测试全局状态 | 修复完成，清理断言及重复测试 PASS | 见下方状态清理清单；父测试进程不初始化/关闭数据库 |
+| B05-F03 同步 main、统一全量回归、同基线 #50 比较 | **BLOCKED** | #11 验证入口未审核通过、未合入 main；没有绕过门禁或自行更新批准摘要 |
+| 第二轮独立审核 | **PENDING** | 修复提交及证据交 ChatGPT 审核；Codex 未自行给出独立审核结论 |
+
+### 前端改动及验证边界
+
+`front/api-test.html` 的清空按钮改为 `promptOpCode('deleteTrades')`，确认后把操作码交给 `deleteTrades(opCode)`。弹窗取消、确认对话框取消、空及纯空白输入均不发 DELETE；关闭弹窗清空密码框。保留密码输入类型，移除原 20 字符截断，避免环境变量中的较长随机操作码无法通过页面完整输入。401 使用固定提示，不回显操作码、不记录秘密，也不触发统计刷新。成功的 DELETE 才刷新统计。
+
+新增 `api/control_plane_frontend_test.go` 与 `api/testdata/control_plane_frontend.cjs`：加载实际 HTML，校验按钮绑定和密码框契约，执行实际内联脚本，经绑定 `127.0.0.1:0` 的临时 HTTP 服务访问真实路由。未配置、无 Header、错误虚拟操作码均返回 401，临时记录保留；正确虚拟操作码删除临时记录并刷新统计。公开 GET config / sim-stats 继续正常。Go 侧额外核验最终 SQLite 行数。未启动 main、策略或 Bot，无公网绑定、生产数据、真实凭证及外部服务请求。
+
+Node.js 集成使用显式 `CONTROL_PLANE_FRONTEND_HTTP=1`；默认全量 Go 测试对该用例记录 **SKIP**，避免给 #11 的 Go-only 隔离镜像新增未审核运行时要求。启用后缺 Node 或集成失败会明确失败，不以 SKIP 代替 PASS。复现命令：
+
+```sh
+CONTROL_PLANE_FRONTEND_HTTP=1 GOMAXPROCS=2 GOPROXY=off go test -mod=readonly -p 1 ./api -run '^TestControlPlane' -count=3 -v
+```
+
+结果：最终版本三次重复执行 **PASS**；每轮包含操作码验证、路由状态检查、未配置/已配置两组页面脚本与 HTTP 集成。原始输出为 `evidence/issue-15/round-2/targeted-tests.log`。默认 opt-in 门禁单独核验，`opt-in-gate.log` 中该集成用例为 **SKIP**，并非其集成测试 PASS。环境：Go 1.26.2 darwin/arm64，Node v26.7.0，低并发串行运行；未运行重型检查。
+
+首个 HTTP 集成尝试 **FAIL**：虚拟种子行没有 `final_resolution`，而统计接口只统计已决议记录，导致测试期望不符；只修正临时种子数据，未修改业务统计逻辑。原始失败输出 `targeted-tests-fixture-failed.log` 保留；中间成功版本亦保留，不覆盖历史证据。后续因加入 opt-in、清理断言及长输入契约而分别重跑，最终结果不替代首次失败事实。
+
+### B05-F06 全局状态及清理顺序
+
+- `globalConfigs`、`configFilePath`、`configInitialized`、`defaultBaseConfig`：持原配置锁恢复。
+- `isSimRunning`、`simStopChan`、`simDoneChan`、`enableMainStrategy`：持原策略锁恢复。测试显式令 ENABLE_MAIN_STRATEGY=false，确保成功停止路径确实改动策略开关；清理后断言原值已恢复。
+- API `db` 引用：保存并恢复；当前 Handler 使用 internal/database 的数据库，API 引用未被替换为临时库。
+- internal/database 私有 singleton 无恢复接口，`CloseDB` 也不清空其引用：所有数据库用例在独立短命测试进程执行，避免在父进程遗留已关闭的句柄。启动前检查不存在数据库和 Pattern worker。子进程仅传递 PATH、TMPDIR 与测试控制标志，不继承真实凭证或应用配置。
+- 通道只替换测试自建通道，不关闭原通道；假任务无 goroutine、无真实执行路径。环境变量经 t.Setenv 自动恢复。
+- 路由用例先恢复状态，再直接断言恢复结果，然后关闭临时数据库、删除临时目录、退出子进程。HTTP 用例先停 server 并等待请求退出，再恢复配置、关闭临时数据库并退出；父进程全局状态不变。三次重复执行均通过。
+
+### B05-F03 验证门禁证据及剩余风险
+
+本轮读取 #11 最新普通评论，其 Round 1 仍为 [REQUEST_CHANGES / PARTIAL](https://github.com/JaydenLee2588/Polymarket15MinsCryptoArbitrageTool/issues/11#issuecomment-7269770586)。fetch 得到最新 main `eec0bd2b5384a3a04f4e975c124e4d7b1f53a0c6`，相较原 main `585ff47cf742a3393bf20ace9e96b9fab1ba3630` 仅合入 #12 文档与证据；不存在 `scripts/verify.sh`。本轮未将未审核的 #11 分支合入，不自动批准源码摘要，也未在条件不满足时同步 main 以声称完成 B05-F03。
+
+因此统一 build/vet/test/race、最终 verifier hash / 已审核镜像 ID、增量源码摘要批准及与 #50 同基线失败比较全部 **BLOCKED**。后续待 #11 审核批准并合入 main，按其机制同步并审查本次前端与测试进程/网络改动，再由统一入口离线串行验证。#50 的三个 RealtimeProtocol 断言失败本轮未执行，不能声称一致或新增回归为零。
+
+#53 历史凭证处置、#54 限流、#55 方法规范继续保持独立范围；本轮不改后端接口方法、鉴权策略或凭证历史。最终提交 SHA 与原 PR #47 更新见交付评论；任务级 token、费用、额度消耗 **UNAVAILABLE**。

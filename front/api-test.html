@@ -402,7 +402,7 @@
                 <span class="method-badge method-delete">DELETE</span>
             </div>
             <div class="endpoint">/api/v1/trades</div>
-            <button class="btn btn-danger" onclick="deleteTrades()">⚠️ 确认清空</button>
+            <button class="btn btn-danger" onclick="promptOpCode('deleteTrades')">⚠️ 确认清空</button>
             <div class="response-container">
                 <div id="delete-response" class="response-area">慎用！此操作不可恢复。</div>
             </div>
@@ -415,7 +415,7 @@
             <div class="lock-icon">🔐</div>
             <h2 class="modal-title">请输入操作码</h2>
             <p id="modal-error" class="modal-error">操作码错误，请重试</p>
-            <input type="password" id="opCodeInput" class="modal-input" placeholder="••••••••" maxlength="20">
+            <input type="password" id="opCodeInput" class="modal-input" placeholder="••••••••">
             <div class="modal-buttons">
                 <button class="btn btn-primary" onclick="confirmOpCode()">确认</button>
                 <button class="btn btn-danger" onclick="closeModal()">取消</button>
@@ -441,11 +441,12 @@
         function closeModal() {
             document.getElementById('opCodeModal').classList.remove('active');
             pendingAction = null;
+            document.getElementById('opCodeInput').value = '';
         }
 
         function confirmOpCode() {
             const code = document.getElementById('opCodeInput').value;
-            if (!code) {
+            if (!code.trim()) {
                 document.getElementById('modal-error').textContent = '请输入操作码';
                 document.getElementById('modal-error').style.display = 'block';
                 return;
@@ -469,6 +470,8 @@
                 case 'reloadConfig':
                     reloadConfig(code);
                     break;
+                case 'deleteTrades':
+                    return deleteTrades(code);
             }
         }
 
@@ -709,7 +712,10 @@
         }
 
         // ========== 数据清空 ==========
-        async function deleteTrades() {
+        async function deleteTrades(opCode) {
+            if (!opCode || !opCode.trim()) {
+                return;
+            }
             if (!confirm('确定要清空所有模拟交易记录吗？此操作不可撤销！')) {
                 return;
             }
@@ -719,13 +725,18 @@
 
             try {
                 const res = await fetch('/api/v1/trades', {
-                    method: 'DELETE'
+                    method: 'DELETE',
+                    headers: { 'X-Operation-Code': opCode }
                 });
+                if (res.status === 401) {
+                    responseEl.textContent = '鉴权失败：操作码未配置或不正确，请确认后重试。';
+                    return;
+                }
                 const data = await res.json();
                 responseEl.textContent = JSON.stringify(data, null, 2);
 
-                if (data.success) {
-                    fetchSimStats();
+                if (res.ok && data.success) {
+                    await fetchSimStats();
                 }
             } catch (err) {
                 responseEl.textContent = '错误: ' + err.message;

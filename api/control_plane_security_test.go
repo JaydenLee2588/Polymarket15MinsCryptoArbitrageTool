@@ -6,6 +6,7 @@ import (
 	"net/http"
 	"net/http/httptest"
 	"os"
+	"os/exec"
 	"path/filepath"
 	"reflect"
 	"testing"
@@ -54,6 +55,12 @@ func TestControlPlaneOperationCode(t *testing.T) {
 }
 
 func TestControlPlaneRoutes(t *testing.T) {
+	if runControlPlaneTestProcess(t) {
+		return
+	}
+	if database.GetDB() != nil || IsPatternStrategyRunning() {
+		t.Fatal("isolated process must not contain an active database or pattern worker")
+	}
 	dir := t.TempDir()
 	if err := database.InitDB(filepath.Join(dir, "trades.db")); err != nil {
 		t.Fatal(err)
@@ -72,13 +79,32 @@ func TestControlPlaneRoutes(t *testing.T) {
 	// start harmless and an accidental stop observable without any trading worker.
 	oldConfigs, oldPath, oldInitialized, oldBase := globalConfigs, configFilePath, configInitialized, defaultBaseConfig
 	oldRunning, oldStop, oldDone := isSimRunning, simStopChan, simDoneChan
+	oldEnableMainStrategy := enableMainStrategy
+	oldAPIDB := db
+	t.Setenv("ENABLE_MAIN_STRATEGY", "false")
+	// Registered before restoration: LIFO runs this check after restoration,
+	// and before closing the disposable database.
+	t.Cleanup(func() {
+		if !reflect.DeepEqual(globalConfigs, oldConfigs) || configFilePath != oldPath || configInitialized != oldInitialized || !reflect.DeepEqual(defaultBaseConfig, oldBase) ||
+			isSimRunning != oldRunning || simStopChan != oldStop || simDoneChan != oldDone || enableMainStrategy != oldEnableMainStrategy || db != oldAPIDB {
+			t.Error("control-plane test globals were not restored")
+		} else {
+			t.Log("restored configuration, strategy flag/channels and API database reference")
+		}
+	})
 	globalConfigs = []StrategyConfig{{ID: "memory-sentinel"}}
 	configFilePath, configInitialized = configPath, true
 	isSimRunning, simStopChan, simDoneChan = true, make(chan struct{}), make(chan struct{})
 	close(simDoneChan)
 	t.Cleanup(func() {
+		globalConfigsMu.Lock()
 		globalConfigs, configFilePath, configInitialized, defaultBaseConfig = oldConfigs, oldPath, oldInitialized, oldBase
+		globalConfigsMu.Unlock()
+		simMu.Lock()
+		enableMainStrategy = oldEnableMainStrategy
 		isSimRunning, simStopChan, simDoneChan = oldRunning, oldStop, oldDone
+		simMu.Unlock()
+		SetDatabase(oldAPIDB)
 	})
 	baseline := append([]StrategyConfig(nil), globalConfigs...)
 	mux := http.NewServeMux()
@@ -165,4 +191,26 @@ func TestControlPlaneRoutes(t *testing.T) {
 			t.Fatalf("authorized %s %s status=%d", endpoint.method, endpoint.path, rec.Code)
 		}
 	}
+}
+
+// Database.InitDB owns a package-private singleton with no restoration API.
+// Run DB-owning cases in disposable test processes so no closed DB handle or
+// strategy/configuration state can leak into other tests, including -count runs.
+func runControlPlaneTestProcess(t *testing.T) bool {
+	t.Helper()
+	if os.Getenv("CONTROL_PLANE_TEST_CHILD") == t.Name() {
+		return false
+	}
+	cmd := exec.Command(os.Args[0], "-test.run=^"+t.Name()+"$", "-test.v")
+	// Do not forward real credentials or application configuration to the child.
+	cmd.Env = []string{"CONTROL_PLANE_TEST_CHILD=" + t.Name(), "PATH=" + os.Getenv("PATH"), "TMPDIR=" + os.TempDir()}
+	if os.Getenv("CONTROL_PLANE_FRONTEND_HTTP") == "1" {
+		cmd.Env = append(cmd.Env, "CONTROL_PLANE_FRONTEND_HTTP=1")
+	}
+	output, err := cmd.CombinedOutput()
+	if err != nil {
+		t.Fatalf("isolated test failed: %v\n%s", err, output)
+	}
+	t.Logf("isolated test output:\n%s", output)
+	return true
 }
