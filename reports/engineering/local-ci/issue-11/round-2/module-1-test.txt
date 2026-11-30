@@ -1,0 +1,421 @@
+module=.
+command=go test -count=1 -json -timeout=5m ./...
+{"Time":"2026-11-30T06:00:53.868885835Z","Action":"start","Package":"Polymarket15MinsCryptoArbitrageTool"}
+{"Time":"2026-11-30T06:00:53.86900446Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool","Output":"?   \tPolymarket15MinsCryptoArbitrageTool\t[no test files]\n"}
+{"Time":"2026-11-30T06:00:53.869022752Z","Action":"skip","Package":"Polymarket15MinsCryptoArbitrageTool","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.584714002Z","Action":"start","Package":"Polymarket15MinsCryptoArbitrageTool/api"}
+{"Time":"2026-11-30T06:00:54.590087419Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestCalculateSigmoidFairPrice"}
+{"Time":"2026-11-30T06:00:54.590148502Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestCalculateSigmoidFairPrice","Output":"=== RUN   TestCalculateSigmoidFairPrice\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590161461Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestCalculateSigmoidFairPrice/Zero_trend_returns_~0.5"}
+{"Time":"2026-11-30T06:00:54.590163127Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestCalculateSigmoidFairPrice/Zero_trend_returns_~0.5","Output":"=== RUN   TestCalculateSigmoidFairPrice/Zero_trend_returns_~0.5\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590169127Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestCalculateSigmoidFairPrice/Zero_trend_returns_~0.5","Output":"--- PASS: TestCalculateSigmoidFairPrice/Zero_trend_returns_~0.5 (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590170586Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestCalculateSigmoidFairPrice/Zero_trend_returns_~0.5","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590174586Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestCalculateSigmoidFairPrice/Strong_positive_trend_returns_high_value"}
+{"Time":"2026-11-30T06:00:54.590175752Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestCalculateSigmoidFairPrice/Strong_positive_trend_returns_high_value","Output":"=== RUN   TestCalculateSigmoidFairPrice/Strong_positive_trend_returns_high_value\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590182252Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestCalculateSigmoidFairPrice/Strong_positive_trend_returns_high_value","Output":"--- PASS: TestCalculateSigmoidFairPrice/Strong_positive_trend_returns_high_value (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590184377Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestCalculateSigmoidFairPrice/Strong_positive_trend_returns_high_value","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590186211Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestCalculateSigmoidFairPrice/Strong_negative_trend_returns_low_value"}
+{"Time":"2026-11-30T06:00:54.590187127Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestCalculateSigmoidFairPrice/Strong_negative_trend_returns_low_value","Output":"=== RUN   TestCalculateSigmoidFairPrice/Strong_negative_trend_returns_low_value\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590189169Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestCalculateSigmoidFairPrice/Strong_negative_trend_returns_low_value","Output":"--- PASS: TestCalculateSigmoidFairPrice/Strong_negative_trend_returns_low_value (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590190169Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestCalculateSigmoidFairPrice/Strong_negative_trend_returns_low_value","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590191127Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestCalculateSigmoidFairPrice/Very_little_time_left_amplifies_signal_(Gamma_effect)"}
+{"Time":"2026-11-30T06:00:54.590192044Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestCalculateSigmoidFairPrice/Very_little_time_left_amplifies_signal_(Gamma_effect)","Output":"=== RUN   TestCalculateSigmoidFairPrice/Very_little_time_left_amplifies_signal_(Gamma_effect)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590197419Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestCalculateSigmoidFairPrice/Very_little_time_left_amplifies_signal_(Gamma_effect)","Output":"--- PASS: TestCalculateSigmoidFairPrice/Very_little_time_left_amplifies_signal_(Gamma_effect) (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590198794Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestCalculateSigmoidFairPrice/Very_little_time_left_amplifies_signal_(Gamma_effect)","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590199877Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestCalculateSigmoidFairPrice/Minimum_time_boundary_(10_seconds)"}
+{"Time":"2026-11-30T06:00:54.590200752Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestCalculateSigmoidFairPrice/Minimum_time_boundary_(10_seconds)","Output":"=== RUN   TestCalculateSigmoidFairPrice/Minimum_time_boundary_(10_seconds)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590202336Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestCalculateSigmoidFairPrice/Minimum_time_boundary_(10_seconds)","Output":"--- PASS: TestCalculateSigmoidFairPrice/Minimum_time_boundary_(10_seconds) (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590203294Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestCalculateSigmoidFairPrice/Minimum_time_boundary_(10_seconds)","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590204461Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestCalculateSigmoidFairPrice","Output":"--- PASS: TestCalculateSigmoidFairPrice (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590205752Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestCalculateSigmoidFairPrice","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590207002Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor"}
+{"Time":"2026-11-30T06:00:54.590208002Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor","Output":"=== RUN   TestGetVolatilityFactor\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590209127Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor/BTC"}
+{"Time":"2026-11-30T06:00:54.590210419Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor/BTC","Output":"=== RUN   TestGetVolatilityFactor/BTC\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590211752Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor/BTC","Output":"--- PASS: TestGetVolatilityFactor/BTC (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590212794Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor/BTC","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590213877Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor/ETH"}
+{"Time":"2026-11-30T06:00:54.590214669Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor/ETH","Output":"=== RUN   TestGetVolatilityFactor/ETH\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590215794Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor/ETH","Output":"--- PASS: TestGetVolatilityFactor/ETH (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590216794Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor/ETH","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590217586Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor/SOL"}
+{"Time":"2026-11-30T06:00:54.590220044Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor/SOL","Output":"=== RUN   TestGetVolatilityFactor/SOL\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590221461Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor/SOL","Output":"--- PASS: TestGetVolatilityFactor/SOL (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590222377Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor/SOL","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590223211Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor/XRP"}
+{"Time":"2026-11-30T06:00:54.590223961Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor/XRP","Output":"=== RUN   TestGetVolatilityFactor/XRP\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590225336Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor/XRP","Output":"--- PASS: TestGetVolatilityFactor/XRP (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590232086Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor/XRP","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590233044Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor/UNKNOWN"}
+{"Time":"2026-11-30T06:00:54.590233877Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor/UNKNOWN","Output":"=== RUN   TestGetVolatilityFactor/UNKNOWN\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590235211Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor/UNKNOWN","Output":"--- PASS: TestGetVolatilityFactor/UNKNOWN (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590236127Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor/UNKNOWN","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590237794Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor","Output":"--- PASS: TestGetVolatilityFactor (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590238836Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590239711Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor_Defaults"}
+{"Time":"2026-11-30T06:00:54.590240502Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor_Defaults","Output":"=== RUN   TestGetVolatilityFactor_Defaults\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590243461Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor_Defaults/BTC_default"}
+{"Time":"2026-11-30T06:00:54.590244294Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor_Defaults/BTC_default","Output":"=== RUN   TestGetVolatilityFactor_Defaults/BTC_default\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590245919Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor_Defaults/BTC_default","Output":"--- PASS: TestGetVolatilityFactor_Defaults/BTC_default (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590247002Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor_Defaults/BTC_default","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590248169Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor_Defaults/ETH_default"}
+{"Time":"2026-11-30T06:00:54.590248961Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor_Defaults/ETH_default","Output":"=== RUN   TestGetVolatilityFactor_Defaults/ETH_default\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590252086Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor_Defaults/ETH_default","Output":"--- PASS: TestGetVolatilityFactor_Defaults/ETH_default (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590253086Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor_Defaults/ETH_default","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590254502Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor_Defaults/SOL_default"}
+{"Time":"2026-11-30T06:00:54.590255336Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor_Defaults/SOL_default","Output":"=== RUN   TestGetVolatilityFactor_Defaults/SOL_default\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590258252Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor_Defaults/SOL_default","Output":"--- PASS: TestGetVolatilityFactor_Defaults/SOL_default (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590259211Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor_Defaults/SOL_default","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590260086Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor_Defaults/XRP_default"}
+{"Time":"2026-11-30T06:00:54.590260877Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor_Defaults/XRP_default","Output":"=== RUN   TestGetVolatilityFactor_Defaults/XRP_default\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590262044Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor_Defaults/XRP_default","Output":"--- PASS: TestGetVolatilityFactor_Defaults/XRP_default (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590264294Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor_Defaults/XRP_default","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590265294Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor_Defaults","Output":"--- PASS: TestGetVolatilityFactor_Defaults (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590266544Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestGetVolatilityFactor_Defaults","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590267419Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_TimeWindow"}
+{"Time":"2026-11-30T06:00:54.590268211Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_TimeWindow","Output":"=== RUN   TestEvaluateStrategy_TimeWindow\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590269169Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_TimeWindow/Too_early"}
+{"Time":"2026-11-30T06:00:54.590270002Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_TimeWindow/Too_early","Output":"=== RUN   TestEvaluateStrategy_TimeWindow/Too_early\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590272377Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_TimeWindow/Too_early","Output":"--- PASS: TestEvaluateStrategy_TimeWindow/Too_early (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590273502Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_TimeWindow/Too_early","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590274336Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_TimeWindow/Too_late"}
+{"Time":"2026-11-30T06:00:54.590276294Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_TimeWindow/Too_late","Output":"=== RUN   TestEvaluateStrategy_TimeWindow/Too_late\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590277461Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_TimeWindow/Too_late","Output":"--- PASS: TestEvaluateStrategy_TimeWindow/Too_late (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590278502Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_TimeWindow/Too_late","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590279544Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_TimeWindow","Output":"--- PASS: TestEvaluateStrategy_TimeWindow (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590280502Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_TimeWindow","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590282752Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_TrendDirection"}
+{"Time":"2026-11-30T06:00:54.590283586Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_TrendDirection","Output":"=== RUN   TestEvaluateStrategy_TrendDirection\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590285002Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_TrendDirection/UP_trend"}
+{"Time":"2026-11-30T06:00:54.590285836Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_TrendDirection/UP_trend","Output":"=== RUN   TestEvaluateStrategy_TrendDirection/UP_trend\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590290544Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_TrendDirection/UP_trend","Output":"--- PASS: TestEvaluateStrategy_TrendDirection/UP_trend (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590291836Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_TrendDirection/UP_trend","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590292836Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_TrendDirection/DOWN_trend"}
+{"Time":"2026-11-30T06:00:54.590293669Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_TrendDirection/DOWN_trend","Output":"=== RUN   TestEvaluateStrategy_TrendDirection/DOWN_trend\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590294877Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_TrendDirection/DOWN_trend","Output":"--- PASS: TestEvaluateStrategy_TrendDirection/DOWN_trend (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590295836Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_TrendDirection/DOWN_trend","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590296711Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_TrendDirection/Weak_trend"}
+{"Time":"2026-11-30T06:00:54.590297544Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_TrendDirection/Weak_trend","Output":"=== RUN   TestEvaluateStrategy_TrendDirection/Weak_trend\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590298711Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_TrendDirection/Weak_trend","Output":"--- PASS: TestEvaluateStrategy_TrendDirection/Weak_trend (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590299669Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_TrendDirection/Weak_trend","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590300752Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_TrendDirection","Output":"--- PASS: TestEvaluateStrategy_TrendDirection (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590304127Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_TrendDirection","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590305002Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_ZScoreTiers"}
+{"Time":"2026-11-30T06:00:54.590305877Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_ZScoreTiers","Output":"=== RUN   TestEvaluateStrategy_ZScoreTiers\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590306836Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_ZScoreTiers/ZScore_below_Tier0"}
+{"Time":"2026-11-30T06:00:54.590307711Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_ZScoreTiers/ZScore_below_Tier0","Output":"=== RUN   TestEvaluateStrategy_ZScoreTiers/ZScore_below_Tier0\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590309086Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_ZScoreTiers/ZScore_below_Tier0","Output":"--- PASS: TestEvaluateStrategy_ZScoreTiers/ZScore_below_Tier0 (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590310836Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_ZScoreTiers/ZScore_below_Tier0","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590311836Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_ZScoreTiers","Output":"--- PASS: TestEvaluateStrategy_ZScoreTiers (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590312752Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_ZScoreTiers","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590313586Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_PriceRange"}
+{"Time":"2026-11-30T06:00:54.590314377Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_PriceRange","Output":"=== RUN   TestEvaluateStrategy_PriceRange\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590315294Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_PriceRange/Price_too_low"}
+{"Time":"2026-11-30T06:00:54.590316127Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_PriceRange/Price_too_low","Output":"=== RUN   TestEvaluateStrategy_PriceRange/Price_too_low\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590331627Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_PriceRange/Price_too_low","Output":"--- PASS: TestEvaluateStrategy_PriceRange/Price_too_low (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590339419Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_PriceRange/Price_too_low","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590341252Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_PriceRange/Price_too_high"}
+{"Time":"2026-11-30T06:00:54.590342336Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_PriceRange/Price_too_high","Output":"=== RUN   TestEvaluateStrategy_PriceRange/Price_too_high\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590348002Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_PriceRange/Price_too_high","Output":"--- PASS: TestEvaluateStrategy_PriceRange/Price_too_high (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590351127Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_PriceRange/Price_too_high","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590354419Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_PriceRange","Output":"--- PASS: TestEvaluateStrategy_PriceRange (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590355711Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_PriceRange","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590356627Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_AmountTiers"}
+{"Time":"2026-11-30T06:00:54.590357544Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_AmountTiers","Output":"=== RUN   TestEvaluateStrategy_AmountTiers\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590361752Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_AmountTiers/Tier_1_price"}
+{"Time":"2026-11-30T06:00:54.590362752Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_AmountTiers/Tier_1_price","Output":"=== RUN   TestEvaluateStrategy_AmountTiers/Tier_1_price\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590365627Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_AmountTiers/Tier_1_price","Output":"--- PASS: TestEvaluateStrategy_AmountTiers/Tier_1_price (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590366794Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_AmountTiers/Tier_1_price","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590368627Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_AmountTiers/Tier_2_price"}
+{"Time":"2026-11-30T06:00:54.590369586Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_AmountTiers/Tier_2_price","Output":"=== RUN   TestEvaluateStrategy_AmountTiers/Tier_2_price\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590371502Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_AmountTiers/Tier_2_price","Output":"--- PASS: TestEvaluateStrategy_AmountTiers/Tier_2_price (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590372877Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_AmountTiers/Tier_2_price","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590382377Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_AmountTiers/Tier_3_price"}
+{"Time":"2026-11-30T06:00:54.590384336Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_AmountTiers/Tier_3_price","Output":"=== RUN   TestEvaluateStrategy_AmountTiers/Tier_3_price\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590385586Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_AmountTiers/Tier_3_price","Output":"--- PASS: TestEvaluateStrategy_AmountTiers/Tier_3_price (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590386669Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_AmountTiers/Tier_3_price","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590387919Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_AmountTiers","Output":"--- PASS: TestEvaluateStrategy_AmountTiers (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590388919Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_AmountTiers","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590389794Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_FullBuySignal"}
+{"Time":"2026-11-30T06:00:54.590390627Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_FullBuySignal","Output":"=== RUN   TestEvaluateStrategy_FullBuySignal\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590393502Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_FullBuySignal","Output":"    strategy_engine_test.go:391: Result: Action=BUY Side=UP ZScore=6.25 FairPrice=1.000 Edge=0.350 Reason=signal_valid\n"}
+{"Time":"2026-11-30T06:00:54.590394794Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_FullBuySignal","Output":"--- PASS: TestEvaluateStrategy_FullBuySignal (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590395752Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Test":"TestEvaluateStrategy_FullBuySignal","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590396627Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.590562086Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/api","Output":"ok  \tPolymarket15MinsCryptoArbitrageTool/api\t0.006s\n"}
+{"Time":"2026-11-30T06:00:54.590567711Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/api","Elapsed":0.006}
+{"Time":"2026-11-30T06:00:54.590640127Z","Action":"start","Package":"Polymarket15MinsCryptoArbitrageTool/bot"}
+{"Time":"2026-11-30T06:00:54.590644794Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/bot","Output":"?   \tPolymarket15MinsCryptoArbitrageTool/bot\t[no test files]\n"}
+{"Time":"2026-11-30T06:00:54.590646544Z","Action":"skip","Package":"Polymarket15MinsCryptoArbitrageTool/bot","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590649544Z","Action":"start","Package":"Polymarket15MinsCryptoArbitrageTool/cmd/backtest"}
+{"Time":"2026-11-30T06:00:54.590650961Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/cmd/backtest","Output":"?   \tPolymarket15MinsCryptoArbitrageTool/cmd/backtest\t[no test files]\n"}
+{"Time":"2026-11-30T06:00:54.590652294Z","Action":"skip","Package":"Polymarket15MinsCryptoArbitrageTool/cmd/backtest","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590659211Z","Action":"start","Package":"Polymarket15MinsCryptoArbitrageTool/internal/backtest"}
+{"Time":"2026-11-30T06:00:54.590660711Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/internal/backtest","Output":"?   \tPolymarket15MinsCryptoArbitrageTool/internal/backtest\t[no test files]\n"}
+{"Time":"2026-11-30T06:00:54.590662169Z","Action":"skip","Package":"Polymarket15MinsCryptoArbitrageTool/internal/backtest","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590664502Z","Action":"start","Package":"Polymarket15MinsCryptoArbitrageTool/internal/database"}
+{"Time":"2026-11-30T06:00:54.590665919Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/internal/database","Output":"?   \tPolymarket15MinsCryptoArbitrageTool/internal/database\t[no test files]\n"}
+{"Time":"2026-11-30T06:00:54.590667086Z","Action":"skip","Package":"Polymarket15MinsCryptoArbitrageTool/internal/database","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.590669752Z","Action":"start","Package":"Polymarket15MinsCryptoArbitrageTool/internal/datarecorder"}
+{"Time":"2026-11-30T06:00:54.590671252Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/internal/datarecorder","Output":"?   \tPolymarket15MinsCryptoArbitrageTool/internal/datarecorder\t[no test files]\n"}
+{"Time":"2026-11-30T06:00:54.590672502Z","Action":"skip","Package":"Polymarket15MinsCryptoArbitrageTool/internal/datarecorder","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.886006544Z","Action":"start","Package":"Polymarket15MinsCryptoArbitrageTool/src"}
+{"Time":"2026-11-30T06:00:54.889185919Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeRSI_InsufficientData"}
+{"Time":"2026-11-30T06:00:54.889213669Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeRSI_InsufficientData","Output":"=== RUN   TestComputeRSI_InsufficientData\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889227794Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeRSI_InsufficientData","Output":"--- PASS: TestComputeRSI_InsufficientData (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889230336Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeRSI_InsufficientData","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.889233294Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeRSI_AllGains"}
+{"Time":"2026-11-30T06:00:54.889234378Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeRSI_AllGains","Output":"=== RUN   TestComputeRSI_AllGains\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889237378Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeRSI_AllGains","Output":"--- PASS: TestComputeRSI_AllGains (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889238461Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeRSI_AllGains","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.889239503Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeRSI_AllLosses"}
+{"Time":"2026-11-30T06:00:54.889240336Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeRSI_AllLosses","Output":"=== RUN   TestComputeRSI_AllLosses\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889241544Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeRSI_AllLosses","Output":"--- PASS: TestComputeRSI_AllLosses (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889242544Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeRSI_AllLosses","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.889243378Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeRSI_Neutral"}
+{"Time":"2026-11-30T06:00:54.889244169Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeRSI_Neutral","Output":"=== RUN   TestComputeRSI_Neutral\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889246128Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeRSI_Neutral","Output":"--- PASS: TestComputeRSI_Neutral (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889247086Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeRSI_Neutral","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.889248044Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestSMA"}
+{"Time":"2026-11-30T06:00:54.889249128Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestSMA","Output":"=== RUN   TestSMA\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889254253Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestSMA","Output":"--- PASS: TestSMA (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889255378Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestSMA","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.889256336Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestSlopeLast"}
+{"Time":"2026-11-30T06:00:54.889257128Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestSlopeLast","Output":"=== RUN   TestSlopeLast\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889259128Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestSlopeLast","Output":"--- PASS: TestSlopeLast (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889261128Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestSlopeLast","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.889262836Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeMACD_InsufficientData"}
+{"Time":"2026-11-30T06:00:54.889263669Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeMACD_InsufficientData","Output":"=== RUN   TestComputeMACD_InsufficientData\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889265836Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeMACD_InsufficientData","Output":"--- PASS: TestComputeMACD_InsufficientData (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889266836Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeMACD_InsufficientData","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.889268544Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeMACD_ValidData"}
+{"Time":"2026-11-30T06:00:54.889269419Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeMACD_ValidData","Output":"=== RUN   TestComputeMACD_ValidData\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889270544Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeMACD_ValidData","Output":"--- PASS: TestComputeMACD_ValidData (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889271836Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeMACD_ValidData","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.889272711Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestEMA"}
+{"Time":"2026-11-30T06:00:54.889273544Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestEMA","Output":"=== RUN   TestEMA\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889274586Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestEMA","Output":"--- PASS: TestEMA (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889275628Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestEMA","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.889276503Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeSessionVWAP_Empty"}
+{"Time":"2026-11-30T06:00:54.889277294Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeSessionVWAP_Empty","Output":"=== RUN   TestComputeSessionVWAP_Empty\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889279086Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeSessionVWAP_Empty","Output":"--- PASS: TestComputeSessionVWAP_Empty (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889280378Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeSessionVWAP_Empty","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.889281253Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeSessionVWAP_SingleCandle"}
+{"Time":"2026-11-30T06:00:54.889282544Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeSessionVWAP_SingleCandle","Output":"=== RUN   TestComputeSessionVWAP_SingleCandle\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889284378Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeSessionVWAP_SingleCandle","Output":"--- PASS: TestComputeSessionVWAP_SingleCandle (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889285419Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeSessionVWAP_SingleCandle","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.889286503Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeSessionVWAP_MultipleCandles"}
+{"Time":"2026-11-30T06:00:54.889287669Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeSessionVWAP_MultipleCandles","Output":"=== RUN   TestComputeSessionVWAP_MultipleCandles\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889289044Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeSessionVWAP_MultipleCandles","Output":"--- PASS: TestComputeSessionVWAP_MultipleCandles (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889290961Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeSessionVWAP_MultipleCandles","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.889291919Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeVWAPSeries"}
+{"Time":"2026-11-30T06:00:54.889292711Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeVWAPSeries","Output":"=== RUN   TestComputeVWAPSeries\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889294878Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeVWAPSeries","Output":"--- PASS: TestComputeVWAPSeries (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889295753Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeVWAPSeries","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.889296919Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeHeikenAshi_Empty"}
+{"Time":"2026-11-30T06:00:54.889298211Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeHeikenAshi_Empty","Output":"=== RUN   TestComputeHeikenAshi_Empty\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889299669Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeHeikenAshi_Empty","Output":"--- PASS: TestComputeHeikenAshi_Empty (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889300669Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeHeikenAshi_Empty","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.889301711Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeHeikenAshi_SingleCandle"}
+{"Time":"2026-11-30T06:00:54.889302544Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeHeikenAshi_SingleCandle","Output":"=== RUN   TestComputeHeikenAshi_SingleCandle\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889303794Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeHeikenAshi_SingleCandle","Output":"--- PASS: TestComputeHeikenAshi_SingleCandle (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889304711Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestComputeHeikenAshi_SingleCandle","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.889305544Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestCountConsecutive_AllGreen"}
+{"Time":"2026-11-30T06:00:54.889306628Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestCountConsecutive_AllGreen","Output":"=== RUN   TestCountConsecutive_AllGreen\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889308878Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestCountConsecutive_AllGreen","Output":"--- PASS: TestCountConsecutive_AllGreen (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889309753Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestCountConsecutive_AllGreen","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.889311378Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestCountConsecutive_MixedEndsRed"}
+{"Time":"2026-11-30T06:00:54.889312169Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestCountConsecutive_MixedEndsRed","Output":"=== RUN   TestCountConsecutive_MixedEndsRed\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889313336Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestCountConsecutive_MixedEndsRed","Output":"--- PASS: TestCountConsecutive_MixedEndsRed (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889315336Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestCountConsecutive_MixedEndsRed","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.889317044Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestCountConsecutive_Empty"}
+{"Time":"2026-11-30T06:00:54.889317961Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestCountConsecutive_Empty","Output":"=== RUN   TestCountConsecutive_Empty\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889319419Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestCountConsecutive_Empty","Output":"--- PASS: TestCountConsecutive_Empty (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889320336Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestCountConsecutive_Empty","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.889321253Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestCountVWAPCrosses"}
+{"Time":"2026-11-30T06:00:54.889322044Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestCountVWAPCrosses","Output":"=== RUN   TestCountVWAPCrosses\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889323169Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestCountVWAPCrosses","Output":"--- PASS: TestCountVWAPCrosses (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889324086Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestCountVWAPCrosses","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.889324878Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestNewRealtimeProtocol"}
+{"Time":"2026-11-30T06:00:54.889325794Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestNewRealtimeProtocol","Output":"=== RUN   TestNewRealtimeProtocol\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889327169Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestNewRealtimeProtocol","Output":"--- PASS: TestNewRealtimeProtocol (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889328086Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestNewRealtimeProtocol","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.889328878Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_GetDefaultHost"}
+{"Time":"2026-11-30T06:00:54.889329794Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_GetDefaultHost","Output":"=== RUN   TestRealtimeProtocol_GetDefaultHost\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889330961Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_GetDefaultHost","Output":"--- PASS: TestRealtimeProtocol_GetDefaultHost (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889332253Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_GetDefaultHost","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.889333086Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_GetProtocolName"}
+{"Time":"2026-11-30T06:00:54.889333919Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_GetProtocolName","Output":"=== RUN   TestRealtimeProtocol_GetProtocolName\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889335336Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_GetProtocolName","Output":"--- PASS: TestRealtimeProtocol_GetProtocolName (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889336961Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_GetProtocolName","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.889338211Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_FormatSubscription_Single"}
+{"Time":"2026-11-30T06:00:54.889339044Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_FormatSubscription_Single","Output":"=== RUN   TestRealtimeProtocol_FormatSubscription_Single\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889378836Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_FormatSubscription_Single","Output":"    protocol_test.go:69: FormatSubscription() error = 没有可订阅的 token IDs\n","OutputType":"error"}
+{"Time":"2026-11-30T06:00:54.889383753Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_FormatSubscription_Single","Output":"--- FAIL: TestRealtimeProtocol_FormatSubscription_Single (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889385169Z","Action":"fail","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_FormatSubscription_Single","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.889387294Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_FormatSubscription_Multiple"}
+{"Time":"2026-11-30T06:00:54.889388294Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_FormatSubscription_Multiple","Output":"=== RUN   TestRealtimeProtocol_FormatSubscription_Multiple\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889433211Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_FormatSubscription_Multiple","Output":"    protocol_test.go:117: FormatSubscription() subscriptions 不是数组\n","OutputType":"error"}
+{"Time":"2026-11-30T06:00:54.889437169Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_FormatSubscription_Multiple","Output":"--- FAIL: TestRealtimeProtocol_FormatSubscription_Multiple (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889438378Z","Action":"fail","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_FormatSubscription_Multiple","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.889439753Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_FormatSubscription_Empty"}
+{"Time":"2026-11-30T06:00:54.889441128Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_FormatSubscription_Empty","Output":"=== RUN   TestRealtimeProtocol_FormatSubscription_Empty\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889442461Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_FormatSubscription_Empty","Output":"    protocol_test.go:130: FormatSubscription() error = 没有可订阅的 token IDs\n","OutputType":"error"}
+{"Time":"2026-11-30T06:00:54.889444336Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_FormatSubscription_Empty","Output":"--- FAIL: TestRealtimeProtocol_FormatSubscription_Empty (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889445378Z","Action":"fail","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_FormatSubscription_Empty","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.889446461Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_ParseMessage_Valid"}
+{"Time":"2026-11-30T06:00:54.889447419Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_ParseMessage_Valid","Output":"=== RUN   TestRealtimeProtocol_ParseMessage_Valid\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889481544Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_ParseMessage_Valid","Output":"--- PASS: TestRealtimeProtocol_ParseMessage_Valid (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889485586Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_ParseMessage_Valid","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.889487086Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_ParseMessage_Invalid"}
+{"Time":"2026-11-30T06:00:54.889489378Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_ParseMessage_Invalid","Output":"=== RUN   TestRealtimeProtocol_ParseMessage_Invalid\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889492128Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_ParseMessage_Invalid","Output":"--- PASS: TestRealtimeProtocol_ParseMessage_Invalid (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889495794Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_ParseMessage_Invalid","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.889497336Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_ParseMessage_Empty"}
+{"Time":"2026-11-30T06:00:54.889498544Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_ParseMessage_Empty","Output":"=== RUN   TestRealtimeProtocol_ParseMessage_Empty\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889512419Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_ParseMessage_Empty","Output":"--- PASS: TestRealtimeProtocol_ParseMessage_Empty (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889516419Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestRealtimeProtocol_ParseMessage_Empty","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.889519669Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestProtocol_Interface"}
+{"Time":"2026-11-30T06:00:54.889520669Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestProtocol_Interface","Output":"=== RUN   TestProtocol_Interface\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889534878Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestProtocol_Interface","Output":"--- PASS: TestProtocol_Interface (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889536294Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src","Test":"TestProtocol_Interface","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.889537586Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Output":"FAIL\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889707169Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src","Output":"FAIL\tPolymarket15MinsCryptoArbitrageTool/src\t0.004s\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.889717253Z","Action":"fail","Package":"Polymarket15MinsCryptoArbitrageTool/src","Elapsed":0.004}
+{"Time":"2026-11-30T06:00:54.889779961Z","Action":"start","Package":"Polymarket15MinsCryptoArbitrageTool/src/cmd"}
+{"Time":"2026-11-30T06:00:54.889785044Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/cmd","Output":"?   \tPolymarket15MinsCryptoArbitrageTool/src/cmd\t[no test files]\n"}
+{"Time":"2026-11-30T06:00:54.889793461Z","Action":"skip","Package":"Polymarket15MinsCryptoArbitrageTool/src/cmd","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.976016336Z","Action":"start","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/builder"}
+{"Time":"2026-11-30T06:00:54.977671128Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/builder","Test":"TestBuildOrder"}
+{"Time":"2026-11-30T06:00:54.977697503Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/builder","Test":"TestBuildOrder","Output":"=== RUN   TestBuildOrder\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.977703294Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/builder","Test":"TestBuildOrder","Output":"--- PASS: TestBuildOrder (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.977705169Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/builder","Test":"TestBuildOrder","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.977707836Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/builder","Test":"TestBuildOrderHash"}
+{"Time":"2026-11-30T06:00:54.977709794Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/builder","Test":"TestBuildOrderHash","Output":"=== RUN   TestBuildOrderHash\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.977771044Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/builder","Test":"TestBuildOrderHash","Output":"--- PASS: TestBuildOrderHash (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.977774253Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/builder","Test":"TestBuildOrderHash","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.977775419Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/builder","Test":"TestBuildOrderSignature"}
+{"Time":"2026-11-30T06:00:54.977776336Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/builder","Test":"TestBuildOrderSignature","Output":"=== RUN   TestBuildOrderSignature\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.977894169Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/builder","Test":"TestBuildOrderSignature","Output":"--- PASS: TestBuildOrderSignature (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.977897294Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/builder","Test":"TestBuildOrderSignature","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.977898461Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/builder","Test":"TestBuildSignedOrder"}
+{"Time":"2026-11-30T06:00:54.977899461Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/builder","Test":"TestBuildSignedOrder","Output":"=== RUN   TestBuildSignedOrder\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.978263294Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/builder","Test":"TestBuildSignedOrder","Output":"--- PASS: TestBuildSignedOrder (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.978266503Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/builder","Test":"TestBuildSignedOrder","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.978267794Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/builder","Test":"TestBuildSignedOrder2"}
+{"Time":"2026-11-30T06:00:54.978269003Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/builder","Test":"TestBuildSignedOrder2","Output":"=== RUN   TestBuildSignedOrder2\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.978327461Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/builder","Test":"TestBuildSignedOrder2","Output":"--- PASS: TestBuildSignedOrder2 (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.978333253Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/builder","Test":"TestBuildSignedOrder2","Elapsed":0}
+{"Time":"2026-11-30T06:00:54.978334378Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/builder","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:54.978814586Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/builder","Output":"ok  \tPolymarket15MinsCryptoArbitrageTool/src/order/builder\t0.003s\n"}
+{"Time":"2026-11-30T06:00:54.978821336Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/builder","Elapsed":0.003}
+{"Time":"2026-11-30T06:00:55.006725211Z","Action":"start","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/builder/mocks"}
+{"Time":"2026-11-30T06:00:55.006737419Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/builder/mocks","Output":"?   \tPolymarket15MinsCryptoArbitrageTool/src/order/builder/mocks\t[no test files]\n"}
+{"Time":"2026-11-30T06:00:55.006741586Z","Action":"skip","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/builder/mocks","Elapsed":0}
+{"Time":"2026-11-30T06:00:55.138001086Z","Action":"start","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/config"}
+{"Time":"2026-11-30T06:00:55.139316044Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/config","Test":"TestGetContracts"}
+{"Time":"2026-11-30T06:00:55.139394919Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/config","Test":"TestGetContracts","Output":"=== RUN   TestGetContracts\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.139401753Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/config","Test":"TestGetContracts","Output":"--- PASS: TestGetContracts (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.139403336Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/config","Test":"TestGetContracts","Elapsed":0}
+{"Time":"2026-11-30T06:00:55.139406753Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/config","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.139467461Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/config","Output":"ok  \tPolymarket15MinsCryptoArbitrageTool/src/order/config\t0.001s\n"}
+{"Time":"2026-11-30T06:00:55.139474211Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/config","Elapsed":0.001}
+{"Time":"2026-11-30T06:00:55.256255044Z","Action":"start","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/contracts/exchange"}
+{"Time":"2026-11-30T06:00:55.256268544Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/contracts/exchange","Output":"?   \tPolymarket15MinsCryptoArbitrageTool/src/order/contracts/exchange\t[no test files]\n"}
+{"Time":"2026-11-30T06:00:55.256273544Z","Action":"skip","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/contracts/exchange","Elapsed":0}
+{"Time":"2026-11-30T06:00:55.265884669Z","Action":"start","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/contracts/exchange-fees"}
+{"Time":"2026-11-30T06:00:55.265897753Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/contracts/exchange-fees","Output":"?   \tPolymarket15MinsCryptoArbitrageTool/src/order/contracts/exchange-fees\t[no test files]\n"}
+{"Time":"2026-11-30T06:00:55.265901794Z","Action":"skip","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/contracts/exchange-fees","Elapsed":0}
+{"Time":"2026-11-30T06:00:55.281757336Z","Action":"start","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/contracts/neg-risk"}
+{"Time":"2026-11-30T06:00:55.281769878Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/contracts/neg-risk","Output":"?   \tPolymarket15MinsCryptoArbitrageTool/src/order/contracts/neg-risk\t[no test files]\n"}
+{"Time":"2026-11-30T06:00:55.281773336Z","Action":"skip","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/contracts/neg-risk","Elapsed":0}
+{"Time":"2026-11-30T06:00:55.291413711Z","Action":"start","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/contracts/neg-risk-fees"}
+{"Time":"2026-11-30T06:00:55.291425086Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/contracts/neg-risk-fees","Output":"?   \tPolymarket15MinsCryptoArbitrageTool/src/order/contracts/neg-risk-fees\t[no test files]\n"}
+{"Time":"2026-11-30T06:00:55.291428253Z","Action":"skip","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/contracts/neg-risk-fees","Elapsed":0}
+{"Time":"2026-11-30T06:00:55.441026836Z","Action":"start","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/eip712"}
+{"Time":"2026-11-30T06:00:55.443311045Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/eip712","Test":"TestBuildEIP712DomainSeparator"}
+{"Time":"2026-11-30T06:00:55.44337317Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/eip712","Test":"TestBuildEIP712DomainSeparator","Output":"=== RUN   TestBuildEIP712DomainSeparator\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.443396836Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/eip712","Test":"TestBuildEIP712DomainSeparator","Output":"--- PASS: TestBuildEIP712DomainSeparator (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.443407128Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/eip712","Test":"TestBuildEIP712DomainSeparator","Elapsed":0}
+{"Time":"2026-11-30T06:00:55.443418795Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/eip712","Test":"TestBuildEIP712DomainSeparatorNoContract"}
+{"Time":"2026-11-30T06:00:55.443421545Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/eip712","Test":"TestBuildEIP712DomainSeparatorNoContract","Output":"=== RUN   TestBuildEIP712DomainSeparatorNoContract\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.443427253Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/eip712","Test":"TestBuildEIP712DomainSeparatorNoContract","Output":"--- PASS: TestBuildEIP712DomainSeparatorNoContract (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.443430336Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/eip712","Test":"TestBuildEIP712DomainSeparatorNoContract","Elapsed":0}
+{"Time":"2026-11-30T06:00:55.44343342Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/eip712","Test":"TestHashTypedDataV4"}
+{"Time":"2026-11-30T06:00:55.443435378Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/eip712","Test":"TestHashTypedDataV4","Output":"=== RUN   TestHashTypedDataV4\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.443473586Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/eip712","Test":"TestHashTypedDataV4","Output":"--- PASS: TestHashTypedDataV4 (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.443484753Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/eip712","Test":"TestHashTypedDataV4","Elapsed":0}
+{"Time":"2026-11-30T06:00:55.443488711Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/eip712","Test":"TestEncode"}
+{"Time":"2026-11-30T06:00:55.443491086Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/eip712","Test":"TestEncode","Output":"=== RUN   TestEncode\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.44349442Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/eip712","Test":"TestEncode","Output":"--- PASS: TestEncode (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.44349742Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/eip712","Test":"TestEncode","Elapsed":0}
+{"Time":"2026-11-30T06:00:55.44349942Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/eip712","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.443734878Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/eip712","Output":"ok  \tPolymarket15MinsCryptoArbitrageTool/src/order/eip712\t0.003s\n"}
+{"Time":"2026-11-30T06:00:55.443746295Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/eip712","Elapsed":0.003}
+{"Time":"2026-11-30T06:00:55.443833128Z","Action":"start","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/model"}
+{"Time":"2026-11-30T06:00:55.443838586Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/model","Output":"?   \tPolymarket15MinsCryptoArbitrageTool/src/order/model\t[no test files]\n"}
+{"Time":"2026-11-30T06:00:55.443840711Z","Action":"skip","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/model","Elapsed":0}
+{"Time":"2026-11-30T06:00:55.547160795Z","Action":"start","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/signer"}
+{"Time":"2026-11-30T06:00:55.548853378Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/signer","Test":"TestSigner"}
+{"Time":"2026-11-30T06:00:55.548874086Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/signer","Test":"TestSigner","Output":"=== RUN   TestSigner\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.549048128Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/signer","Test":"TestSigner","Output":"--- PASS: TestSigner (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.549051378Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/signer","Test":"TestSigner","Elapsed":0}
+{"Time":"2026-11-30T06:00:55.549053753Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/signer","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.54917867Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/signer","Output":"ok  \tPolymarket15MinsCryptoArbitrageTool/src/order/signer\t0.002s\n"}
+{"Time":"2026-11-30T06:00:55.549185086Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/signer","Elapsed":0.002}
+{"Time":"2026-11-30T06:00:55.582010878Z","Action":"start","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/utils"}
+{"Time":"2026-11-30T06:00:55.583917753Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/utils","Test":"TestGetVerifyingContractAddress"}
+{"Time":"2026-11-30T06:00:55.583967211Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/utils","Test":"TestGetVerifyingContractAddress","Output":"=== RUN   TestGetVerifyingContractAddress\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.583985086Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/utils","Test":"TestGetVerifyingContractAddress","Output":"--- PASS: TestGetVerifyingContractAddress (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.583992378Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/utils","Test":"TestGetVerifyingContractAddress","Elapsed":0}
+{"Time":"2026-11-30T06:00:55.583997461Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/utils","Test":"TestGenerateRandomSalt"}
+{"Time":"2026-11-30T06:00:55.583999586Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/utils","Test":"TestGenerateRandomSalt","Output":"=== RUN   TestGenerateRandomSalt\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.584002836Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/utils","Test":"TestGenerateRandomSalt","Output":"--- PASS: TestGenerateRandomSalt (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.584005045Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/utils","Test":"TestGenerateRandomSalt","Elapsed":0}
+{"Time":"2026-11-30T06:00:55.584009503Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/utils","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.58408992Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/utils","Output":"ok  \tPolymarket15MinsCryptoArbitrageTool/src/order/utils\t0.002s\n"}
+{"Time":"2026-11-30T06:00:55.584102253Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src/order/utils","Elapsed":0.002}
+{"Time":"2026-11-30T06:00:55.709055378Z","Action":"start","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime"}
+{"Time":"2026-11-30T06:00:55.710314628Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestNewStream"}
+{"Time":"2026-11-30T06:00:55.710334878Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestNewStream","Output":"=== RUN   TestNewStream\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.710341003Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestNewStream","Output":"--- PASS: TestNewStream (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.71034267Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestNewStream","Elapsed":0}
+{"Time":"2026-11-30T06:00:55.710345253Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestNewStreamWithCustomConfig"}
+{"Time":"2026-11-30T06:00:55.710347753Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestNewStreamWithCustomConfig","Output":"=== RUN   TestNewStreamWithCustomConfig\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.710349378Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestNewStreamWithCustomConfig","Output":"--- PASS: TestNewStreamWithCustomConfig (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.710350878Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestNewStreamWithCustomConfig","Elapsed":0}
+{"Time":"2026-11-30T06:00:55.710351878Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestParseBookUpdate"}
+{"Time":"2026-11-30T06:00:55.710352711Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestParseBookUpdate","Output":"=== RUN   TestParseBookUpdate\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.71035392Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestParseBookUpdate","Output":"--- PASS: TestParseBookUpdate (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.710355045Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestParseBookUpdate","Elapsed":0}
+{"Time":"2026-11-30T06:00:55.710355878Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestParseTradeEvent"}
+{"Time":"2026-11-30T06:00:55.71035692Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestParseTradeEvent","Output":"=== RUN   TestParseTradeEvent\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.710358295Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestParseTradeEvent","Output":"--- PASS: TestParseTradeEvent (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.710359253Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestParseTradeEvent","Elapsed":0}
+{"Time":"2026-11-30T06:00:55.710360128Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestGetBestBidAsk"}
+{"Time":"2026-11-30T06:00:55.710361253Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestGetBestBidAsk","Output":"=== RUN   TestGetBestBidAsk\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.71036242Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestGetBestBidAsk","Output":"--- PASS: TestGetBestBidAsk (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.710363336Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestGetBestBidAsk","Elapsed":0}
+{"Time":"2026-11-30T06:00:55.71036417Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestGetMidPrice"}
+{"Time":"2026-11-30T06:00:55.71036492Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestGetMidPrice","Output":"=== RUN   TestGetMidPrice\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.710367211Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestGetMidPrice","Output":"--- PASS: TestGetMidPrice (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.71036817Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestGetMidPrice","Elapsed":0}
+{"Time":"2026-11-30T06:00:55.710369003Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestGetSpread"}
+{"Time":"2026-11-30T06:00:55.710369753Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestGetSpread","Output":"=== RUN   TestGetSpread\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.710370836Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestGetSpread","Output":"--- PASS: TestGetSpread (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.710372878Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestGetSpread","Elapsed":0}
+{"Time":"2026-11-30T06:00:55.71037442Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestSessionManager"}
+{"Time":"2026-11-30T06:00:55.710376878Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestSessionManager","Output":"=== RUN   TestSessionManager\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.710378503Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestSessionManager","Output":"--- PASS: TestSessionManager (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.71037942Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestSessionManager","Elapsed":0}
+{"Time":"2026-11-30T06:00:55.710380378Z","Action":"run","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestMarketSession"}
+{"Time":"2026-11-30T06:00:55.71038117Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestMarketSession","Output":"=== RUN   TestMarketSession\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.710383586Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestMarketSession","Output":"--- PASS: TestMarketSession (0.00s)\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.710384503Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Test":"TestMarketSession","Elapsed":0}
+{"Time":"2026-11-30T06:00:55.710385295Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Output":"PASS\n","OutputType":"frame"}
+{"Time":"2026-11-30T06:00:55.710477711Z","Action":"output","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Output":"ok  \tPolymarket15MinsCryptoArbitrageTool/src/realtime\t0.001s\n"}
+{"Time":"2026-11-30T06:00:55.710489878Z","Action":"pass","Package":"Polymarket15MinsCryptoArbitrageTool/src/realtime","Elapsed":0.001}
+
+exit_code=1
+elapsed_seconds=6
+status=FAIL

@@ -1,0 +1,4 @@
+. build PASS exit=0 24s
+. vet PASS exit=0 5s
+. test FAIL exit=1 6s
+. race FAIL exit=1 39s
