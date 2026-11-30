@@ -1,0 +1,10 @@
+{
+  "response_type": "dict",
+  "top_level_keys": [
+    "error",
+    "migration",
+    "docs"
+  ],
+  "count": null,
+  "first_item_keys": null
+}
