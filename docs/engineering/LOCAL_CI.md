@@ -16,7 +16,7 @@ scripts/verify.sh race
 
 默认使用本机已有 `polymarket-engineering-lab:day0-builder`，先解析为镜像 ID 再执行，`--pull=never`。镜像不存在、Docker 不可用、缺少离线依赖或工具链不支持时记录阻塞，不自动拉取/构建镜像、不下载工具链或安装依赖。无需在宿主机安装对应 Go 版本。Docker Desktop 如需本地访问权限，由运行环境处理。
 
-`VERIFY_OUTPUT_DIR=/absolute/path` 可指定证据父目录，每次创建独立 `run-XXXXXXXX`，不覆盖历史。默认 `.local-ci/` 被 Git 忽略。`VERIFY_IMAGE` 可选择已有、重新审计过的等效 builder；切换镜像后须重新核查凭证排除、模块缓存、Go、gcc 与 race 支持。这里的镜像只是复用的工程实验环境，**不是正式 Benchmark 冻结批准**。
+`VERIFY_OUTPUT_DIR=/absolute/path` 可指定证据父目录，每次创建独立 `run-XXXXXXXX`，不覆盖历史。默认 `.local-ci/` 被 Git 忽略。`VERIFY_IMAGE` 只能选择解析后仍匹配已批准 image_id 的已有标签或 ID；切换实际镜像必须先按下文流程重新审查并批准。这里的镜像只是复用的工程实验环境，**不是正式 Benchmark 冻结批准**。
 
 不要直接调用内部 `--container` 分支；它只在脚本创建的隔离容器内使用。不要在携带凭证的宿主机直接执行本仓库测试。
 
@@ -68,3 +68,27 @@ Day 0 Dockerfile 和 `.dockerignore` 来源为归档分支 `origin/poc/m0-day0-d
 未来若负责人批准零额外费用的自动化，可在已核实免费额度/自有 Runner 成本与权限的执行器上调用同一脚本并上传证据；必须另行确认镜像供应、依赖预置、日志保密和费用策略。本 PR 不创建工作流或触发远程运行，不能承诺未来任何服务永远免费。
 
 机制故障注入检查：`scripts/tests/verify.test.sh`。它使用临时最小仓库与 Docker 替身检查宿主编排器，覆盖原始非零退出传播、单项 NOT_RUN、容器缺失结果、安全摘要门禁、非法参数与具名 skip 识别；不调用真实 Docker 或项目测试，也不替代实际隔离执行。
+
+## 增量源码安全审查与摘要更新（Round 2）
+
+摘要门禁不是允许 Agent 自动信任新代码的工具。脚本只计算候选摘要、比对并阻塞；没有自动写回摘要、跳过审核或批准任意新镜像的选项。流程如下：
+
+1. **固定输入与差异**：记录 `git rev-parse HEAD`、`git status --porcelain`、最近已审核 commit 和当前 main SHA。检查从已审核版本到候选版本的所有 Go 文件、每个 module 的 go.mod/go.sum，以及未跟踪文件；使用候选运行目录的 source-manifest.txt 与上一份清单比较。禁止仅检查 `_test.go`，忽略包初始化或依赖变化。
+2. **形成具体审查记录**：在 `docs/engineering/local-ci-audits/` 新建记录，注明审查人、日期、旧/候选 commit 与源摘要、逐项变更范围、调用链与副作用结论、镜像 ID 和证据路径。审查内容至少包括 TestMain/init/包级变量、测试帮助函数、网络/下单/链上调用、配置/凭证读取、文件/DB 路径、goroutine/服务启动、依赖与 Go 工具链要求、fixture/embed 输入需求。无法确认的变化保持 BLOCKED。
+3. **取得具体更新批准**：将候选摘要、记录和明确安全结论提交给负责人。批准引用必须明确对应本次候选摘要/范围，不能将通用任务授权或上一轮批准复制为未知新代码批准。负责人可明确委托独立审核人；在记录中区分实施方审查、独立审核与负责人的更新批准。批准未取得时不得更改现用摘要或执行新测试。
+4. **手动登记已批准输入**：批准后，才手动更新 `local-ci-audited-source.sha256` 和 `local-ci-audit.tsv` 的 source_sha256，同时登记 reviewer、authorization（实际批准链接/引用）、record、record_sha256。若换镜像，必须重新审查镜像构建输入、凭证排除、依赖缓存和工具链，并单独批准新的完整 image_id。提交记录和配置供复审，不自动批准后续增量。
+5. **使用统一入口验证并归档**：脚本要求实测源摘要同时匹配摘要文件与注册记录，审查 Markdown 的 SHA256 匹配 record_sha256，镜像 ID 匹配批准值，才创建容器；创建后再次核对容器的实际 `.Image`。运行目录保存审查记录副本、授权注册记录和校验值。注册记录提供可审计的人工批准链，不是批准者身份的加密认证；真实性由 Git 历史和独立审核核对。
+
+如果输入变化，`scripts/verify.sh all` 会在源摘要门禁处 BLOCKED，并写出 source.sha256/source-manifest.txt；这些文件只能用于**候选审查**，不能无条件复制为新的批准值。源码内容未变时不需要刷新摘要；本轮 round-2.md 正是保留首轮已授权源摘要/镜像，不声称新源码批准或独立审核通过。
+
+### #15 合入后的处理
+
+本轮核查 PR #47（Issue #15）仍为 OPEN，未将其引入本分支。本轮实际验证只覆盖首轮源摘要，不能声称验证了 #15。若 #15 日后合入，首先由摘要门禁阻塞；审查其 Go diff、新增 HTTP/认证测试、环境变量读取、请求/DB 隔离和包初始化后，按上述流程取得**具体新摘要**批准再登记。本轮授权记录不覆盖尚未合入的变化。模拟该场景的故障注入已验证：新增 Go 文件会阻塞，即使只手动换掉摘要文件，也会因授权记录不符继续阻塞。
+
+## 镜像与宿主结果独立校验（Round 2）
+
+`VERIFY_IMAGE` 现在仅允许选择解析后等于已审查 image_id 的已有镜像标签/ID，不能借此改用任意镜像。完整镜像 SHA256 与批准记录双重绑定；无 pull、安装、网络或服务启动变更。
+
+容器只写原始 `container-results.tsv`。宿主 `scripts/verify-results.awk` 根据模块清单、请求模式、原始 TSV、逐项日志的退出码/耗时/状态以及 Docker 返回值重新生成 `results.tsv`，不以 Docker 返回 0 直接判成功。拒绝未知/重复项、非法状态或数值、状态与退出码矛盾、日志缺失或不符、具名测试被跳过却报 PASS、runner 与结果矛盾。请求项缺失/无效标 BLOCKED，未请求项 NOT_RUN；保留原始 TSV 和日志供审计，不覆盖成伪造的成功证据。
+
+宿主整体退出：0 表示所有请求项 PASS；1 表示结果一致且有 FAIL/BLOCKED；2 表示前置门禁、证据缺失或矛盾。原始命令退出码保存在 TSV/日志中，原始 Docker 返回值见 runner-exit-code.txt，宿主结论见 overall-exit-code.txt，证据问题见 validation-errors.txt。故障注入还覆盖了 runner 假零退出、全部 PASS 却 runner 非零、PASS 搭配命令非零、日志不符、错误镜像等路径。

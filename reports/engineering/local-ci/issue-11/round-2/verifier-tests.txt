@@ -1,0 +1,1 @@
+PASS: single/all PASS, check FAIL, raw exit preservation, false-zero/nonzero contradictions, missing/duplicate rows, log mismatch/missing, named skip, wrong tag/container image, audit tampering, source change, unauthorized digest refresh, invalid mode
