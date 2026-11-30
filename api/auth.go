@@ -4,13 +4,16 @@ import (
 	"crypto/subtle"
 	"encoding/json"
 	"net/http"
+	"os"
+	"strings"
 )
-
-// 操作码 - 硬编码在后端，不暴露到前端
-const operationCode = "qwer1234"
 
 // ValidateOperationCode 验证操作码 (使用常量时间比较，防止时序攻击)
 func ValidateOperationCode(code string) bool {
+	operationCode := os.Getenv("OPERATION_CODE")
+	if strings.TrimSpace(operationCode) == "" || code == "" {
+		return false
+	}
 	return subtle.ConstantTimeCompare([]byte(code), []byte(operationCode)) == 1
 }
 

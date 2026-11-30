@@ -1,0 +1,164 @@
+=== RUN   TestControlPlaneFrontendHTTP
+    control_plane_frontend_test.go:19: isolated test output:
+        === RUN   TestControlPlaneFrontendHTTP
+        === RUN   TestControlPlaneFrontendHTTP/unconfigured
+        2026/11/30 01:11:39 📊 [GetTradeStats] 查询结果: count=1, pnl=0.00, win=0
+        2026/11/30 01:11:39 📊 [GetTradeStats] 查询结果: count=1, pnl=0.00, win=0
+            control_plane_frontend_test.go:69: PASS frontend contract + actual loopback HTTP (unconfigured): cancel/empty/header/401/delete/read-only
+        === RUN   TestControlPlaneFrontendHTTP/configured
+        2026/11/30 01:11:39 📊 [GetTradeStats] 查询结果: count=1, pnl=0.00, win=0
+        2026/11/30 01:11:39 📊 [GetTradeStats] 查询结果: count=1, pnl=0.00, win=0
+        2026/11/30 01:11:39 🗑️ [DeleteTradesHandler] 所有模拟交易记录已清空
+        2026/11/30 01:11:39 📊 [GetTradeStats] 查询结果: count=0, pnl=0.00, win=0
+        2026/11/30 01:11:39 📊 [GetTradeStats] 查询结果: count=0, pnl=0.00, win=0
+            control_plane_frontend_test.go:69: PASS frontend contract + actual loopback HTTP (configured): cancel/empty/header/401/delete/read-only
+        --- PASS: TestControlPlaneFrontendHTTP (0.29s)
+            --- PASS: TestControlPlaneFrontendHTTP/unconfigured (0.23s)
+            --- PASS: TestControlPlaneFrontendHTTP/configured (0.06s)
+        PASS
+--- PASS: TestControlPlaneFrontendHTTP (0.30s)
+=== RUN   TestControlPlaneOperationCode
+=== RUN   TestControlPlaneOperationCode/unset
+=== RUN   TestControlPlaneOperationCode/unset_with_header
+=== RUN   TestControlPlaneOperationCode/whitespace
+=== RUN   TestControlPlaneOperationCode/missing
+=== RUN   TestControlPlaneOperationCode/wrong
+=== RUN   TestControlPlaneOperationCode/valid
+--- PASS: TestControlPlaneOperationCode (0.00s)
+    --- PASS: TestControlPlaneOperationCode/unset (0.00s)
+    --- PASS: TestControlPlaneOperationCode/unset_with_header (0.00s)
+    --- PASS: TestControlPlaneOperationCode/whitespace (0.00s)
+    --- PASS: TestControlPlaneOperationCode/missing (0.00s)
+    --- PASS: TestControlPlaneOperationCode/wrong (0.00s)
+    --- PASS: TestControlPlaneOperationCode/valid (0.00s)
+=== RUN   TestControlPlaneRoutes
+    control_plane_security_test.go:58: isolated test output:
+        === RUN   TestControlPlaneRoutes
+        === RUN   TestControlPlaneRoutes/unconfigured
+        === RUN   TestControlPlaneRoutes/unconfigured_header
+        === RUN   TestControlPlaneRoutes/missing
+        === RUN   TestControlPlaneRoutes/wrong
+        2026/11/30 01:11:39 📊 [GetTradeStats] 查询结果: count=0, pnl=0.00, win=0
+        2026/11/30 01:11:39 🗑️ [DeleteTradesHandler] 所有模拟交易记录已清空
+        2026/11/30 01:11:39 ⏸️ Main 策略已禁用 (ENABLE_MAIN_STRATEGY=false)，仅维护市场状态供 Pattern 策略使用
+        2026/11/30 01:11:39 🛑 已发送停止信号，等待模拟循环退出...
+        2026/11/30 01:11:39 ✅ 模拟循环已确认退出
+        2026/11/30 01:11:39 💾 配置已保存到 /var/folders/t5/4fb8hbjs54z7ln660wsm4yy40000gn/T/TestControlPlaneRoutes4128046679/001/config.yaml，共 1 个配置组
+        2026/11/30 01:11:39 🔄 配置已热加载，共 1 个配置组
+        --- PASS: TestControlPlaneRoutes (0.00s)
+            --- PASS: TestControlPlaneRoutes/unconfigured (0.00s)
+            --- PASS: TestControlPlaneRoutes/unconfigured_header (0.00s)
+            --- PASS: TestControlPlaneRoutes/missing (0.00s)
+            --- PASS: TestControlPlaneRoutes/wrong (0.00s)
+        PASS
+--- PASS: TestControlPlaneRoutes (0.01s)
+=== RUN   TestControlPlaneFrontendHTTP
+    control_plane_frontend_test.go:19: isolated test output:
+        === RUN   TestControlPlaneFrontendHTTP
+        === RUN   TestControlPlaneFrontendHTTP/unconfigured
+        2026/11/30 01:11:39 📊 [GetTradeStats] 查询结果: count=1, pnl=0.00, win=0
+        2026/11/30 01:11:39 📊 [GetTradeStats] 查询结果: count=1, pnl=0.00, win=0
+            control_plane_frontend_test.go:69: PASS frontend contract + actual loopback HTTP (unconfigured): cancel/empty/header/401/delete/read-only
+        === RUN   TestControlPlaneFrontendHTTP/configured
+        2026/11/30 01:11:39 📊 [GetTradeStats] 查询结果: count=1, pnl=0.00, win=0
+        2026/11/30 01:11:39 📊 [GetTradeStats] 查询结果: count=1, pnl=0.00, win=0
+        2026/11/30 01:11:39 🗑️ [DeleteTradesHandler] 所有模拟交易记录已清空
+        2026/11/30 01:11:39 📊 [GetTradeStats] 查询结果: count=0, pnl=0.00, win=0
+        2026/11/30 01:11:39 📊 [GetTradeStats] 查询结果: count=0, pnl=0.00, win=0
+            control_plane_frontend_test.go:69: PASS frontend contract + actual loopback HTTP (configured): cancel/empty/header/401/delete/read-only
+        --- PASS: TestControlPlaneFrontendHTTP (0.12s)
+            --- PASS: TestControlPlaneFrontendHTTP/unconfigured (0.06s)
+            --- PASS: TestControlPlaneFrontendHTTP/configured (0.06s)
+        PASS
+--- PASS: TestControlPlaneFrontendHTTP (0.13s)
+=== RUN   TestControlPlaneOperationCode
+=== RUN   TestControlPlaneOperationCode/unset
+=== RUN   TestControlPlaneOperationCode/unset_with_header
+=== RUN   TestControlPlaneOperationCode/whitespace
+=== RUN   TestControlPlaneOperationCode/missing
+=== RUN   TestControlPlaneOperationCode/wrong
+=== RUN   TestControlPlaneOperationCode/valid
+--- PASS: TestControlPlaneOperationCode (0.00s)
+    --- PASS: TestControlPlaneOperationCode/unset (0.00s)
+    --- PASS: TestControlPlaneOperationCode/unset_with_header (0.00s)
+    --- PASS: TestControlPlaneOperationCode/whitespace (0.00s)
+    --- PASS: TestControlPlaneOperationCode/missing (0.00s)
+    --- PASS: TestControlPlaneOperationCode/wrong (0.00s)
+    --- PASS: TestControlPlaneOperationCode/valid (0.00s)
+=== RUN   TestControlPlaneRoutes
+    control_plane_security_test.go:58: isolated test output:
+        === RUN   TestControlPlaneRoutes
+        === RUN   TestControlPlaneRoutes/unconfigured
+        === RUN   TestControlPlaneRoutes/unconfigured_header
+        === RUN   TestControlPlaneRoutes/missing
+        === RUN   TestControlPlaneRoutes/wrong
+        2026/11/30 01:11:40 📊 [GetTradeStats] 查询结果: count=0, pnl=0.00, win=0
+        2026/11/30 01:11:40 🗑️ [DeleteTradesHandler] 所有模拟交易记录已清空
+        2026/11/30 01:11:40 ⏸️ Main 策略已禁用 (ENABLE_MAIN_STRATEGY=false)，仅维护市场状态供 Pattern 策略使用
+        2026/11/30 01:11:40 🛑 已发送停止信号，等待模拟循环退出...
+        2026/11/30 01:11:40 ✅ 模拟循环已确认退出
+        2026/11/30 01:11:40 💾 配置已保存到 /var/folders/t5/4fb8hbjs54z7ln660wsm4yy40000gn/T/TestControlPlaneRoutes3666665992/001/config.yaml，共 1 个配置组
+        2026/11/30 01:11:40 🔄 配置已热加载，共 1 个配置组
+        --- PASS: TestControlPlaneRoutes (0.00s)
+            --- PASS: TestControlPlaneRoutes/unconfigured (0.00s)
+            --- PASS: TestControlPlaneRoutes/unconfigured_header (0.00s)
+            --- PASS: TestControlPlaneRoutes/missing (0.00s)
+            --- PASS: TestControlPlaneRoutes/wrong (0.00s)
+        PASS
+--- PASS: TestControlPlaneRoutes (0.01s)
+=== RUN   TestControlPlaneFrontendHTTP
+    control_plane_frontend_test.go:19: isolated test output:
+        === RUN   TestControlPlaneFrontendHTTP
+        === RUN   TestControlPlaneFrontendHTTP/unconfigured
+        2026/11/30 01:11:40 📊 [GetTradeStats] 查询结果: count=1, pnl=0.00, win=0
+        2026/11/30 01:11:40 📊 [GetTradeStats] 查询结果: count=1, pnl=0.00, win=0
+            control_plane_frontend_test.go:69: PASS frontend contract + actual loopback HTTP (unconfigured): cancel/empty/header/401/delete/read-only
+        === RUN   TestControlPlaneFrontendHTTP/configured
+        2026/11/30 01:11:40 📊 [GetTradeStats] 查询结果: count=1, pnl=0.00, win=0
+        2026/11/30 01:11:40 📊 [GetTradeStats] 查询结果: count=1, pnl=0.00, win=0
+        2026/11/30 01:11:40 🗑️ [DeleteTradesHandler] 所有模拟交易记录已清空
+        2026/11/30 01:11:40 📊 [GetTradeStats] 查询结果: count=0, pnl=0.00, win=0
+        2026/11/30 01:11:40 📊 [GetTradeStats] 查询结果: count=0, pnl=0.00, win=0
+            control_plane_frontend_test.go:69: PASS frontend contract + actual loopback HTTP (configured): cancel/empty/header/401/delete/read-only
+        --- PASS: TestControlPlaneFrontendHTTP (0.12s)
+            --- PASS: TestControlPlaneFrontendHTTP/unconfigured (0.06s)
+            --- PASS: TestControlPlaneFrontendHTTP/configured (0.06s)
+        PASS
+--- PASS: TestControlPlaneFrontendHTTP (0.13s)
+=== RUN   TestControlPlaneOperationCode
+=== RUN   TestControlPlaneOperationCode/unset
+=== RUN   TestControlPlaneOperationCode/unset_with_header
+=== RUN   TestControlPlaneOperationCode/whitespace
+=== RUN   TestControlPlaneOperationCode/missing
+=== RUN   TestControlPlaneOperationCode/wrong
+=== RUN   TestControlPlaneOperationCode/valid
+--- PASS: TestControlPlaneOperationCode (0.00s)
+    --- PASS: TestControlPlaneOperationCode/unset (0.00s)
+    --- PASS: TestControlPlaneOperationCode/unset_with_header (0.00s)
+    --- PASS: TestControlPlaneOperationCode/whitespace (0.00s)
+    --- PASS: TestControlPlaneOperationCode/missing (0.00s)
+    --- PASS: TestControlPlaneOperationCode/wrong (0.00s)
+    --- PASS: TestControlPlaneOperationCode/valid (0.00s)
+=== RUN   TestControlPlaneRoutes
+    control_plane_security_test.go:58: isolated test output:
+        === RUN   TestControlPlaneRoutes
+        === RUN   TestControlPlaneRoutes/unconfigured
+        === RUN   TestControlPlaneRoutes/unconfigured_header
+        === RUN   TestControlPlaneRoutes/missing
+        === RUN   TestControlPlaneRoutes/wrong
+        2026/11/30 01:11:40 📊 [GetTradeStats] 查询结果: count=0, pnl=0.00, win=0
+        2026/11/30 01:11:40 🗑️ [DeleteTradesHandler] 所有模拟交易记录已清空
+        2026/11/30 01:11:40 ⏸️ Main 策略已禁用 (ENABLE_MAIN_STRATEGY=false)，仅维护市场状态供 Pattern 策略使用
+        2026/11/30 01:11:40 🛑 已发送停止信号，等待模拟循环退出...
+        2026/11/30 01:11:40 ✅ 模拟循环已确认退出
+        2026/11/30 01:11:40 💾 配置已保存到 /var/folders/t5/4fb8hbjs54z7ln660wsm4yy40000gn/T/TestControlPlaneRoutes3598957810/001/config.yaml，共 1 个配置组
+        2026/11/30 01:11:40 🔄 配置已热加载，共 1 个配置组
+        --- PASS: TestControlPlaneRoutes (0.00s)
+            --- PASS: TestControlPlaneRoutes/unconfigured (0.00s)
+            --- PASS: TestControlPlaneRoutes/unconfigured_header (0.00s)
+            --- PASS: TestControlPlaneRoutes/missing (0.00s)
+            --- PASS: TestControlPlaneRoutes/wrong (0.00s)
+        PASS
+--- PASS: TestControlPlaneRoutes (0.01s)
+PASS
+ok  	Polymarket15MinsCryptoArbitrageTool/api	0.986s

@@ -1,0 +1,13 @@
+git diff --check: PASS
+Round 2 backend auth, listen configuration, go.mod/go.sum unchanged: PASS
+Latest fetched main: eec0bd2b5384a3a04f4e975c124e4d7b1f53a0c6
+main delta since original implementation baseline: docs-only
+Approved #11 verification entry present on main: False
+Issue #11 latest review read: REQUEST_CHANGES / PARTIAL
+Full build/vet/test/race and same-baseline #50 comparison: BLOCKED (verification prerequisite unmet)
+Browser rendering/native DOM events: NOT RUN / PARTIAL; Node VM contract is not browser evidence
+Evidence-only SHA256 d33e8c33c8cd4422e32c86066bb7225edb23a38546c9dbd3d5997aea01d6fc48 front/api-test.html
+Evidence-only SHA256 ada958950acbb3ead53c898c928f5860ef11d4bf66af6228816b3ff4a4771f4d api/control_plane_security_test.go
+Evidence-only SHA256 9f0a23d52b6a5ce7b989cb3212e4a5b11a15282f4d45ddfdc0bf367c90adaea6 api/control_plane_frontend_test.go
+Evidence-only SHA256 21d2fe6270f907feb56de243f07103cebdfb29843a3e20d4cc275575eb71c2a3 api/testdata/control_plane_frontend.cjs
+Hashes above are not an approved #11 source summary and do not authorize full verification.

@@ -1,0 +1,8 @@
+# Polymarket15MinsCryptoArbitrageTool/api
+api/data_management.go:7:2: open /Users/jayden/Library/Caches/go-build/eb/eb07886d88155fd8b237f12805fc0ff678fb090012e189661392094e1c249155-d: operation not permitted
+# Polymarket15MinsCryptoArbitrageTool/api
+api/pattern_config_loader.go:9:2: open /Users/jayden/Library/Caches/go-build/a6/a659edda18881b626f4d82efbcfdbd205391c9f38b88533e92fca8d638f7b9f5-d: operation not permitted
+# Polymarket15MinsCryptoArbitrageTool/api
+api/strategy.go:18:2: open /Users/jayden/Library/Caches/go-build/8d/8d07a5563f10dacd5b6eaf2e322ded9b3f189ac768ed83e9f1d00f97a6e77e35-d: operation not permitted
+FAIL	Polymarket15MinsCryptoArbitrageTool/api [setup failed]
+FAIL

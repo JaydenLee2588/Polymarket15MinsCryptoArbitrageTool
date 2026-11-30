@@ -1,0 +1,5 @@
+go: downloading github.com/go-telegram-bot-api/telegram-bot-api/v5 v5.5.1
+# Polymarket15MinsCryptoArbitrageTool
+bot/telegram.go:13:2: module lookup disabled by GOPROXY=off
+FAIL	Polymarket15MinsCryptoArbitrageTool [setup failed]
+FAIL

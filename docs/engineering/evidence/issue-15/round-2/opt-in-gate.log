@@ -1,0 +1,5 @@
+=== RUN   TestControlPlaneFrontendHTTP
+    control_plane_frontend_test.go:17: opt-in Node.js HTTP integration: set CONTROL_PLANE_FRONTEND_HTTP=1
+--- SKIP: TestControlPlaneFrontendHTTP (0.00s)
+PASS
+ok  	Polymarket15MinsCryptoArbitrageTool/api	0.346s
