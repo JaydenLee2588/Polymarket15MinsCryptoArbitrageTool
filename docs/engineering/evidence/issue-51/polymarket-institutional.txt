@@ -1,0 +1,450 @@
+Polymarket Institutional: Event Contracts, Market Data & API Access
+Polymarket
+Institutional
+Compute
+New
+API Documentation
+Accuracy
+Low-Latency Access
+Chainlink API Key
+Get Started
+The World’s
+Largest Prediction Market.
+Get Started
+Event-based derivatives with direct market access via Websockets and REST APIs.
+Price discovery across event
+contracts
+Trade event contracts across politics, economics, sports, and more on a regulated central limit order book with transparent pricing and deep liquidity.
+Get Started
+High-performance execution and market access
+High-performance Websockets and REST APIs for direct market access, with real-time streaming, drop copy, and VPC connectivity options.
+Get Started
+Transparent, fully collateralized settlement
+Fully collateralized contracts with central counterparty clearing. Portfolio margin optimization for directional and mutually exclusive outcomes.
+Get Started
+Macro traders hedging global outcomes
+Hedge or express views on political, economic, and geopolitical outcomes with event-based derivatives that settle to transparent, verifiable results.
+Risk desks tracking real-time exposure
+Fully collateralized contracts with mark-to-market valuations, position-level P&L tracking, and CSV export for book-close accounting and risk reporting.
+Asset managers optimizing portfolio margin
+Portfolio margin optimization, batch account valuations, and comprehensive reporting via Websockets, REST APIs, or scheduled CSV exports.
+19
+How many Fed rate cuts in 2026?
+51
+What will WTI Crude Oil (WTI) hit in June 2026?
+3
+What price will Bitcoin hit in 2026?
+1
+Palantir (PLTR) Up or Down on June 2?
+1
+Will Anthropic’s valuation hit __ by June 30?
+1
+2026 NBA Champion
+1
+How many Fed rate cuts in 2026?
+1
+What will WTI Crude Oil (WTI) hit in June 2026?
+Python
+from polymarket import PublicClient, SecureClient
+
+market = PublicClient().get_market(slug="will-fed-cut-rates")
+token_id = market.outcomes.yes.token_id
+
+client = SecureClient.create(private_key="0x...")
+order = client.place_market_order(
+    token_id=token_id,
+    side="BUY",
+    amount="5.00",
+)
+►
+ORDER CONFIRMED
+ID    0x7f3a9c2e4b8d1f6a
+FILLED    10 @ $0.50
+Will Apple beat quarterly earnings?
+2026-08-17 10:00 UTC
+24%
+Outcome
+Yes
+Quantity
+5,000
+Avg
+22.5¢
+Value
+$3,800
+Return
++237.8%
+Managed Optimistic Oracle V2
+◇
+□
+⊕
+Will the S&P 500 close above 6,000 this week?
+Settled Statement
+Settled as
+Yes
+Settled Time
+Sun, 31 May 2026 23:00:06 GMT
+Identifier
+YES_OR_NO_QUERY
+Requester
+0x65070be91477460d8a7aeeb94ef92fe056c2f2a7
+Settlement Tx
+0x446705b5014d9dc7a11c781d39bb820c19891ec8f3ceca8dff6d18d6829e2872
+Managed Optimistic Oracle V2
+◇
+□
+⊕
+Fed rate decision: cut at the June meeting?
+Settled Statement
+Settled as
+No
+Settled Time
+Sun, 31 May 2026 23:00:06 GMT
+Identifier
+YES_OR_NO_QUERY
+Requester
+0x65070be91477460d8a7aeeb94ef92fe056c2f2a7
+Settlement Tx
+0x446705b5014d9dc7a11c781d39bb820c19891ec8f3ceca8dff6d18d6829e2872
+Managed Optimistic Oracle V2
+◇
+□
+⊕
+Bitcoin above $125,000 by year end?
+Settled Statement
+Settled as
+Yes
+Settled Time
+Sun, 31 May 2026 23:00:06 GMT
+Identifier
+YES_OR_NO_QUERY
+Requester
+0x65070be91477460d8a7aeeb94ef92fe056c2f2a7
+Settlement Tx
+0x446705b5014d9dc7a11c781d39bb820c19891ec8f3ceca8dff6d18d6829e2872
+Managed Optimistic Oracle V2
+◇
+□
+⊕
+Will Meta Platforms, Inc. hit $740 in June?
+Settled Statement
+Settled as
+No
+Settled Time
+Sun, 31 May 2026 23:00:06 GMT
+Identifier
+YES_OR_NO_QUERY
+Requester
+0x65070be91477460d8a7aeeb94ef92fe056c2f2a7
+Settlement Tx
+0x446705b5014d9dc7a11c781d39bb820c19891ec8f3ceca8dff6d18d6829e2872
+Managed Optimistic Oracle V2
+◇
+□
+⊕
+Ethereum above $2,080 on May 31, 7PM ET?
+Settled Statement
+Settled as
+Yes
+Settled Time
+Sun, 31 May 2026 23:00:06 GMT
+Identifier
+YES_OR_NO_QUERY
+Requester
+0x65070be91477460d8a7aeeb94ef92fe056c2f2a7
+Settlement Tx
+0x446705b5014d9dc7a11c781d39bb820c19891ec8f3ceca8dff6d18d6829e2872
+Managed Optimistic Oracle V2
+◇
+□
+⊕
+Nvidia above $1,400 before July?
+Settled Statement
+Settled as
+Yes
+Settled Time
+Sun, 31 May 2026 23:00:06 GMT
+Identifier
+YES_OR_NO_QUERY
+Requester
+0x65070be91477460d8a7aeeb94ef92fe056c2f2a7
+Settlement Tx
+0x446705b5014d9dc7a11c781d39bb820c19891ec8f3ceca8dff6d18d6829e2872
+Managed Optimistic Oracle V2
+◇
+□
+⊕
+Will Apple beat Q3 earnings estimates?
+Settled Statement
+Settled as
+Yes
+Settled Time
+Sun, 31 May 2026 23:00:06 GMT
+Identifier
+YES_OR_NO_QUERY
+Requester
+0x65070be91477460d8a7aeeb94ef92fe056c2f2a7
+Settlement Tx
+0x446705b5014d9dc7a11c781d39bb820c19891ec8f3ceca8dff6d18d6829e2872
+Managed Optimistic Oracle V2
+◇
+□
+⊕
+Lakers to win the NBA Championship?
+Settled Statement
+Settled as
+No
+Settled Time
+Sun, 31 May 2026 23:00:06 GMT
+Identifier
+YES_OR_NO_QUERY
+Requester
+0x65070be91477460d8a7aeeb94ef92fe056c2f2a7
+Settlement Tx
+0x446705b5014d9dc7a11c781d39bb820c19891ec8f3ceca8dff6d18d6829e2872
+Managed Optimistic Oracle V2
+◇
+□
+⊕
+US CPI above 3.4% in May?
+Settled Statement
+Settled as
+No
+Settled Time
+Sun, 31 May 2026 23:00:06 GMT
+Identifier
+YES_OR_NO_QUERY
+Requester
+0x65070be91477460d8a7aeeb94ef92fe056c2f2a7
+Settlement Tx
+0x446705b5014d9dc7a11c781d39bb820c19891ec8f3ceca8dff6d18d6829e2872
+Managed Optimistic Oracle V2
+◇
+□
+⊕
+Will the S&P 500 close above 6,000 this week?
+Settled Statement
+Settled as
+Yes
+Settled Time
+Sun, 31 May 2026 23:00:06 GMT
+Identifier
+YES_OR_NO_QUERY
+Requester
+0x65070be91477460d8a7aeeb94ef92fe056c2f2a7
+Settlement Tx
+0x446705b5014d9dc7a11c781d39bb820c19891ec8f3ceca8dff6d18d6829e2872
+Managed Optimistic Oracle V2
+◇
+□
+⊕
+Fed rate decision: cut at the June meeting?
+Settled Statement
+Settled as
+No
+Settled Time
+Sun, 31 May 2026 23:00:06 GMT
+Identifier
+YES_OR_NO_QUERY
+Requester
+0x65070be91477460d8a7aeeb94ef92fe056c2f2a7
+Settlement Tx
+0x446705b5014d9dc7a11c781d39bb820c19891ec8f3ceca8dff6d18d6829e2872
+Managed Optimistic Oracle V2
+◇
+□
+⊕
+Bitcoin above $125,000 by year end?
+Settled Statement
+Settled as
+Yes
+Settled Time
+Sun, 31 May 2026 23:00:06 GMT
+Identifier
+YES_OR_NO_QUERY
+Requester
+0x65070be91477460d8a7aeeb94ef92fe056c2f2a7
+Settlement Tx
+0x446705b5014d9dc7a11c781d39bb820c19891ec8f3ceca8dff6d18d6829e2872
+Managed Optimistic Oracle V2
+◇
+□
+⊕
+Will Meta Platforms, Inc. hit $740 in June?
+Settled Statement
+Settled as
+No
+Settled Time
+Sun, 31 May 2026 23:00:06 GMT
+Identifier
+YES_OR_NO_QUERY
+Requester
+0x65070be91477460d8a7aeeb94ef92fe056c2f2a7
+Settlement Tx
+0x446705b5014d9dc7a11c781d39bb820c19891ec8f3ceca8dff6d18d6829e2872
+Managed Optimistic Oracle V2
+◇
+□
+⊕
+Ethereum above $2,080 on May 31, 7PM ET?
+Settled Statement
+Settled as
+Yes
+Settled Time
+Sun, 31 May 2026 23:00:06 GMT
+Identifier
+YES_OR_NO_QUERY
+Requester
+0x65070be91477460d8a7aeeb94ef92fe056c2f2a7
+Settlement Tx
+0x446705b5014d9dc7a11c781d39bb820c19891ec8f3ceca8dff6d18d6829e2872
+Polymarket
+Institutional Data
+powered by Intercontinental Exchange
+Normalized, structured data feeds
+Crowd-sourced probability assessments delivered in the same formats and infrastructure you already use to access markets, compatible with existing ICE data offerings including securities pricing, fundamental data, and corporate actions.
+Near real-time and historical access
++
+Live data via the ICE Consolidated Feed, plus historical time-series data through ICE Consolidated History for backtesting and quantitative analysis.
+Security and company-level mapping
++
+Polymarket signals are mapped to specific securities and companies using ICE’s entity identification and reference databases, making them directly actionable within institutional research and risk workflows.
+@
+  &{#UE0})!% 1/$@ &{#U E0})! %1 /$@&{#U
+  E0})!%1/ $@&{#UE0}
+  )!%1/$@& {#UE0})
+  !%1/$@&{#UE0}) !%1/$
+@
+#UE0 })!%1/$@&{#UE0})!%1/$@&{#UE0})!%1/$@&{#UE0 }
+  )! %1/$@&{#UE0})!% 1/$@&{ #UE0})!%1/$ @
+  &{ #UE0})!%1/$@&{#UE0}
+E
+  0})!%1/$@&{ #UE0})!%1/$@&{#
+  UE0})! %1/$@&{
+  #UE0}) !%1/$@&
+  {#UE0}) !%1/$@
+&
+})!%1/$@&{#UE0})!%1/$@&{#UE0})!
+%
+  1/$@&{# UE0})!%1/$@&
+  {#UE0})!%1 /$@&{#UE0
+  })!%1/$@&{ #UE0})!%1/$@& {#UE0})!%1
+/
+)
+  !%1/$@&{# UE0})!%1/$@&
+  {#UE0 })!%1/$@&{#UE0})
+  !%1/$@&{ #UE0})!
+  %1/$@&{# UE0})!%
+1
+)
+  !%1/$@&{#U E0})!
+  %1/$@&{#U E0})!%
+  1/$@&{#UE 0})!%1/$@&{ #UE0
+  })!%1 /$@&{#UE0})!%1/
+$
+@
+  &{#UE0})!%1 /$@&{#UE0})!%
+  1/$@&{#UE 0})!%1
+  /$@&{#UE0})!%1/ $@&{#UE0})!%1/$
+  @&{#UE0})!%1/ $@&{#U
+E
+/
+  $@&{#UE 0})!%1/$@&{#U
+  E0})!%1 /$@&{#U
+  E0})!%1 /$@&{#U
+  E0})!%1/ $@&{#U
+E
+@
+  &{#UE0})!% 1/$@&{#UE 0})!%1 /$@&
+  {#UE0})! %1/$@&{#U
+  E0})!%1/ $@&{#UE
+  0})!%1/$@&{ #UE0})!
+%
+Institutional Data
+powered by Intercontinental Exchange
+Normalized, structured data feeds
+Crowd-sourced probability assessments delivered in the same formats and infrastructure you already use to access markets, compatible with existing ICE data offerings including securities pricing, fundamental data, and corporate actions.
+Near real-time and historical access
++
+Live data via the ICE Consolidated Feed, plus historical time-series data through ICE Consolidated History for backtesting and quantitative analysis.
+Security and company-level mapping
++
+Polymarket signals are mapped to specific securities and companies using ICE’s entity identification and reference databases, making them directly actionable within institutional research and risk workflows.
+News & research
+Announcements, analysis, and market-driven reporting on how real-time probability signals are changing the way institutions understand the world.
+Visit The Oracle
+Bloomberg
+,
+Jul 14, 2026
+Polymarket Partners With Crypto Firm During World Cup Semifinals
+Crypto brokerage Blockchain.com Group Holdings Inc. has partnered with Polymarket to offer prediction markets to its users in time for the World Cup semifinals.
+CNBC
+,
+Jun 2, 2026
+Polymarket closes its first block trade as prediction markets push for Wall Street adoption
+Prediction market platforms have increasingly looked to institutional traders, not individual ones, as the next venue for growth.
+Frequently asked questions
+How institutions trade, settle, and get started on Polymarket — from eligibility and onboarding to oracle resolution.
+Who is eligible to trade on Polymarket?
+Only non-US based institutions located in non-restricted jurisdictions are eligible to onboard on Polymarket.
+How do I get started?
+Polymarket operates a decentralized, non-custodial model where non-US based institutions can sign up with their wallet address and email address. Once your wallet is connected, you can either begin trading directly on the UI or connect to the API.
+Is there a faster connection, or a different API? Do you offer discounted fees?
+Yes, colocation is available for those who certify they are located in non-restricted jurisdictions. Active takers can also climb tiers and earn daily pUSD rebates (up to 50%) through our
+Taker Rebate Program
+.
+Are there incentive programs?
+We do not operate a market making program, or maintain bilateral designated market making programs with specific participants. However, we do have an array of liquidity and volume incentive programs, such as our Liquidity Reward Program and Referral Program.
+Does Polymarket hold my funds?
+No. Polymarket is non-custodial — assets stay in your wallet, secured by your private key, and trades execute through audited smart contracts on Polygon. Polymarket never takes possession of your funds.
+What do the prices on Polymarket mean?
+Every share is priced between $0.00 and $1.00, and the price equals the market’s implied probability. A “Yes” share trading at $0.65 means the market believes there’s roughly a 65% chance the event occurs.
+How are markets resolved?
+Resolution runs through the UMA Optimistic Oracle. A proposer posts the outcome with a bond, anyone has a 2-hour window to dispute, and disputes escalate to a UMA token holder vote. Undisputed markets resolve in ~2 hours; disputed ones take 4–6 days.
+What happens to my shares after resolution?
+Winning outcome tokens become redeemable for $1.00 pUSD each through the CTF collateral adapter; losing tokens are worth $0.00. Once a market resolves, trading stops.
+What currency do I trade and settle in?
+All positions and payouts are denominated in pUSD, a USD-denominated stablecoin on Polygon. You fund your wallet with pUSD and trade directly against the order book.
+Can I integrate via API?
+Yes. Full REST and WebSocket APIs are available for order placement, market data, and account management, with documentation tailored to institutional integrations.
+Is there a minimum balance to get started?
+No. There’s no minimum — fund your wallet with any amount of pUSD and begin trading immediately.
+Which jurisdictions are restricted?
+Restricted jurisdictions include the United States and other sanctioned or prohibited regions. Eligibility is confirmed during onboarding.
+Get Started
+To contact the Polymarket institutional onboarding team, please email:
+institutional@polymarket.com
+All Capital Markets Entities looking to consume Polymarket data must do so in consultation with Polymarket and ICE.
+This applies to any Polymarket data or content, whether sourced from the API or on-chain, and whether in raw, derived, aggregated, or anonymized form. It also applies to the resale, sub licensing, or redistribution of this information to any capital market entities.
+A Capital Markets Entity means a non-retail, professional entity that engages in capital markets activities (e.g., brokerage, market making, proprietary trading, index calculation, or ETF issuance). Examples of such entities include market data distributors, broker-dealers, futures commission merchants, registered investment advisors, hedge funds, investment managers, proprietary trading firms, commodity pool operators, financial technology companies, banks, clearing houses, and exchanges, or an affiliate of any such entity.
+So if you plan to distribute, it's on you to confirm your recipients don't fall into either category. If you or your clients are Capital Markets Entities, please contact us here to find out more:
+data-licensing@polymarket.com
+and
+sales-icedataservices-usinsidesales@theice.com
+.
+Polymarket
+Institutional
+Event-based derivatives, market data, and institutional access for teams building on real-time probability signals.
+Get Started
+Compute
+API Documentation
+Development SDKs
+Maker Rebates Program
+Low-Latency Access
+Chainlink API Key
+Polymarket
+Accuracy
+Activity
+Press
+Help and Security
+Availability
+Help Center
+Status
+Legal
+Privacy Policy
+Terms of Service
+©
+2026
+Polymarket Institutional. All rights reserved.
+Terms of Use
+Privacy Policy
+Polymarket
