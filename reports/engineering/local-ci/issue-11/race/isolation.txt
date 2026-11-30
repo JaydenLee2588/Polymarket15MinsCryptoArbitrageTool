@@ -1,0 +1,2 @@
+network=none readonly=true privileged=false caps=["ALL"] mounts=/evidence /verify.sh /work/source  memory=4294967296 nano_cpus=2000000000
+exit=1 oom=false error=

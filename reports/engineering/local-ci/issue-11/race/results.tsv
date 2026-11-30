@@ -1,0 +1,5 @@
+module	check	status	exit_code	elapsed_seconds
+.	race	FAIL	1	38
+.	build	NOT_RUN	UNAVAILABLE	0
+.	vet	NOT_RUN	UNAVAILABLE	0
+.	test	NOT_RUN	UNAVAILABLE	0

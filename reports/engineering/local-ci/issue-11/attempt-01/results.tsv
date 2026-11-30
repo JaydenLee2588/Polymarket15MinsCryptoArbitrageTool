@@ -1,0 +1,5 @@
+module	check	status	exit_code	elapsed_seconds
+.	build	PASS	0	26
+.	vet	PASS	0	5
+.	test	FAIL	1	7
+.	race	FAIL	1	36

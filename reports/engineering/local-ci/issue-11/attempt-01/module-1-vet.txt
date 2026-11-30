@@ -1,0 +1,6 @@
+module=.
+command=go vet ./...
+
+exit_code=0
+elapsed_seconds=5
+status=PASS

@@ -1,0 +1,6 @@
+module=.
+command=go build ./...
+
+exit_code=0
+elapsed_seconds=24
+status=PASS

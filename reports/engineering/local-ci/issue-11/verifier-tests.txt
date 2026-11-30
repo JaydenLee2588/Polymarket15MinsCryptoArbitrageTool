@@ -1,0 +1,1 @@
+PASS: exit propagation, NOT_RUN, missing results, source safety gate, invalid mode, skip classification

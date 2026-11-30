@@ -1,0 +1,6 @@
+source_sha256	396d196dc33f130f860c474d91127a732aa88d6f91d03a68a60b205080e419ae
+image_id	sha256:99ead371b729880ee253c9d6afdbaf8731446a409fb427e35f94daa59cd487a9
+reviewer	Codex (implementation safety review; independent review pending)
+authorization	https://github.com/JaydenLee2588/Polymarket15MinsCryptoArbitrageTool/issues/11#issuecomment-7269770586 (retained unchanged source/image only)
+record	docs/engineering/local-ci-audits/round-2.md
+record_sha256	a93d247e59fa8fd751d61b6473e94da455943f7d0fd57f8e586cb81368636f07
