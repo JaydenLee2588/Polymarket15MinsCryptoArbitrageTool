@@ -1,0 +1,50 @@
+{
+  "scope": "Public documentation only; single GET per URL; no auth, retries, form submission, account operation or WS subscription",
+  "sources": [
+    {
+      "file": "polymarket-institutional.html",
+      "url": "https://institutional.polymarket.com/",
+      "requested_at_utc": "2026-11-30T06:35:55.394930+00:00",
+      "method": "GET",
+      "authenticated": false,
+      "status": 200,
+      "final_url": "https://institutional.polymarket.com/",
+      "response_date": "Mon, 30 Nov 2026 06:34:10 GMT",
+      "content_type": "text/html; charset=utf-8",
+      "retry_after": null,
+      "bytes": 159321,
+      "sha256": "5a0d5bd5b0b344551d00964ecc7fa739baca55fb5ad7d177dfc209af0b6754b0",
+      "completed_at_utc": "2026-11-30T06:35:56.182371+00:00"
+    },
+    {
+      "file": "chainlink-public-discovery.json",
+      "url": "https://api.dataengine.chain.link/api/v1/discovery?base_asset=BTC,ETH,SOL,XRP&quote_asset=USD&status=live",
+      "requested_at_utc": "2026-11-30T06:35:55.395120+00:00",
+      "method": "GET",
+      "authenticated": false,
+      "status": 200,
+      "final_url": "https://api.dataengine.chain.link/api/v1/discovery?base_asset=BTC,ETH,SOL,XRP&quote_asset=USD&status=live",
+      "response_date": "Mon, 30 Nov 2026 06:35:56 GMT",
+      "content_type": "application/json; charset=utf-8",
+      "retry_after": null,
+      "bytes": 3541,
+      "sha256": "31f022d456b59d49f27cf1e0d616c15b7232b7571215bc39eb2b20598506ff09",
+      "completed_at_utc": "2026-11-30T06:35:56.317526+00:00"
+    },
+    {
+      "file": "polymarket-api.md",
+      "url": "https://docs.polymarket.com/getting-started/api.md",
+      "requested_at_utc": "2026-11-30T06:35:55.396051+00:00",
+      "method": "GET",
+      "authenticated": false,
+      "status": 200,
+      "final_url": "https://docs.polymarket.com/getting-started/api.md",
+      "response_date": "Mon, 30 Nov 2026 06:35:55 GMT",
+      "content_type": "text/markdown; charset=utf-8",
+      "retry_after": null,
+      "bytes": 7981,
+      "sha256": "95c8a47e6d811485a389f889c85ae9a62f441403a2bfa2994fe816ef94e7b4b5",
+      "completed_at_utc": "2026-11-30T06:35:55.937349+00:00"
+    }
+  ]
+}

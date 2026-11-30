@@ -1,0 +1,178 @@
+Terms of Service | Chainlink
+Copy as PNG
+Copy as SVG
+Download all logos
+View brand guidelines
+Platform
+Interop & Orchestration
+Cross-Chain Interoperability Protocol (CCIP)
+Move data and value across any blockchain
+Chainlink Runtime Environment (CRE)
+All-in-one orchestration layer
+Fulcrum
+new
+Orchestrate financing agreements, collateral, and payments
+Chainlink for Agents
+new
+Verified data, execution, and cross-chain layer for AI agents
+The Chainlink Stack
+Platform overview
+Data
+Data Streams
+Access high-frequency market data for next-gen DeFi
+Market and Data Feeds
+Utilize ultra-secure onchain data for smart contracts
+DataLink
+Publish and commercialize institutional data across blockchains
+Proof of Reserve
+Verify tokenized and wrapped asset reserves
+SmartData
+Enhance tokenized RWAs with offchain data
+Compliance, privacy, & more
+Payments Orchestrator
+new
+Orchestration and interoperability for tokenized deposits
+Chainlink Privacy Standard
+Private transactions on any blockchain
+Automated Compliance Engine (ACE)
+Enable compliance-focused digital assets
+Digital Transfer Agent (DTA) Technical Standard
+Unlock streamlined tokenized fund operations
+VRF
+Ensure fair outcomes in games, NFTs, and more
+Solutions
+Institutions
+Asset managers
+Commercial banks
+Digital asset custodians
+Exchanges & trading venues
+Financial market infrastructure
+Government & public sector
+Onchain Markets
+Tokenized assets
+Stablecoins
+Payments & settlement
+Prediction markets
+DeFi protocols
+Blockchain ecosystems
+Success Stories
+Swift, Chainlink, DTCC, Euroclear @ Sibos 2025: Establishing a Unified Standard for Asset Servicing
+Kinexys by J.P. Morgan on Institutional Adoption of Blockchain Technology
+Developers
+Get Started
+Docs
+Agent Skills
+Faucets
+Bootcamps
+Get Involved
+Get certified
+Become an expert
+Popular
+Developer resources
+Intro to Chainlink and Solidity
+Chainlink Hackathon
+Chainlink Data Feeds documentation
+LINK token contracts
+CRE Explained: Orchestrate Onchain + Offchain Systems With Chainlink
+Resources
+What's Happening
+Blog
+Future Is On
+Events
+Newsroom
+Community
+Learn
+Whitepaper
+FAQ
+Education hub
+Ecosystem
+Become a data provider
+Staking
+Economics
+Reserve
+Popular
+Real-world assets explained
+What is a blockchain oracle?
+What is a cross-chain bridge?
+What is asset tokenization
+What is a stablecoin?
+Insights
+Talk to an expert
+Start building
+Start building
+Get the latest Chainlink content straight to your inbox.
+Email Address
+Yes, I agree to receive email communications
+Thank you for signing up. Please check your inbox to confirm your subscription.
+Oops! Something went wrong while submitting the form. Please try again
+platform
+Overview
+Cross-Chain (CCIP)
+Runtime Environment (CRE)
+Fulcrum
+NEW
+Chainlink for Agents
+NEW
+Payments Orchestrator
+NEW
+Privacy Standard
+Automated Compliance (ACE)
+Digital Transfer Agent (DTA)
+Data Streams
+Market and Data Feeds
+DataLink
+Proof of Reserve
+SmartData
+solutions
+Asset managers
+Commercial banks
+Digital asset custodians
+Exchanges & trading venues
+Financial market infrastructure
+Government & public sector
+Tokenized assets
+Stablecoins
+Payments & settlement
+Prediction markets
+DeFi protocols
+Blockchain ecosystems
+Get Involved
+Community
+Get certified
+Become an expert
+Chainlink Hackathon
+Bootcamps
+Code of conduct
+developers
+Docs
+Agent Skills
+Faucets
+Bootcamps
+What's happening
+Insights
+Blog
+Events
+Newsroom
+ecosystem
+Become a data provider
+Staking
+Economics
+Chainlink® ©
+2026
+Chainlink Foundation
+Terms
+Privacy
+Brand
+Security
+Contact
+Legal
+X (Formerly Twitter)
+LinkedIn
+Youtube
+Instagram
+Instagram
+Discord
+Telegram
+Reddit
+Facebook
+WeChat

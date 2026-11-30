@@ -1,0 +1,16 @@
+{
+  "result": "PASS",
+  "scope": "Offline source integrity, local links and documented contract only; no runtime subscription or independent review",
+  "source_files_verified": 18,
+  "public_discovery": {
+    "feed_count": 8,
+    "twap_ids_verified": 0
+  },
+  "contract_checks": [
+    "four documented symbols",
+    "60s Chainlink-only TwapPoint",
+    "decimal string and milliseconds",
+    "free key application",
+    "paid direct self-service"
+  ]
+}

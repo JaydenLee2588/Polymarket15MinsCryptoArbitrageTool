@@ -1,0 +1,140 @@
+{
+  "scope": "Public documentation only; single GET per URL; no auth, retries, form submission, account operation or WS subscription",
+  "sources": [
+    {
+      "file": "polybolt-overview.md",
+      "url": "https://docs.polymarket.com/api-reference/live-data/overview.md",
+      "requested_at_utc": "2026-11-30T06:34:53.345849+00:00",
+      "method": "GET",
+      "authenticated": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+      "completed_at_utc": "2026-11-30T06:34:53.833869+00:00"
+    },
+    {
+      "file": "polybolt-channel.md",
+      "url": "https://docs.polymarket.com/api-reference/wss/polybolt.md",
+      "requested_at_utc": "2026-11-30T06:34:53.346203+00:00",
+      "method": "GET",
+      "authenticated": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+      "completed_at_utc": "2026-11-30T06:34:53.856718+00:00"
+    },
+    {
+      "file": "polybolt-key-request.html",
+      "url": "https://institutional.polymarket.com/request-chainlink-api-key",
+      "requested_at_utc": "2026-11-30T06:34:53.346300+00:00",
+      "method": "GET",
+      "authenticated": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+      "completed_at_utc": "2026-11-30T06:34:53.924349+00:00"
+    },
+    {
+      "file": "polymarket-geoblock.md",
+      "url": "https://docs.polymarket.com/api-reference/geoblock.md",
+      "requested_at_utc": "2026-11-30T06:34:53.346380+00:00",
+      "method": "GET",
+      "authenticated": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+      "completed_at_utc": "2026-11-30T06:34:53.847885+00:00"
+    },
+    {
+      "file": "chainlink-sign-up.md",
+      "url": "https://docs.chain.link/data-streams/sign-up.md",
+      "requested_at_utc": "2026-11-30T06:34:53.833988+00:00",
+      "method": "GET",
+      "authenticated": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+      "completed_at_utc": "2026-11-30T06:34:54.089892+00:00"
+    },
+    {
+      "file": "chainlink-billing.md",
+      "url": "https://docs.chain.link/data-streams/billing.md",
+      "requested_at_utc": "2026-11-30T06:34:53.847963+00:00",
+      "method": "GET",
+      "authenticated": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+      "completed_at_utc": "2026-11-30T06:34:54.090140+00:00"
+    },
+    {
+      "file": "chainlink-limits.md",
+      "url": "https://docs.chain.link/data-streams/rate-limits.md",
+      "requested_at_utc": "2026-11-30T06:34:53.856898+00:00",
+      "method": "GET",
+      "authenticated": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+      "completed_at_utc": "2026-11-30T06:34:54.089500+00:00"
+    },
+    {
+      "file": "chainlink-twap.md",
+      "url": "https://docs.chain.link/data-streams/concepts/twap-streams.md",
+      "requested_at_utc": "2026-11-30T06:34:53.924420+00:00",
+      "method": "GET",
+      "authenticated": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+      "completed_at_utc": "2026-11-30T06:34:54.090456+00:00"
+    },
+    {
+      "file": "chainlink-timestamps.md",
+      "url": "https://docs.chain.link/data-streams/how-report-timestamps-work.md",
+      "requested_at_utc": "2026-11-30T06:34:54.089554+00:00",
+      "method": "GET",
+      "authenticated": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+      "completed_at_utc": "2026-11-30T06:34:54.187817+00:00"
+    },
+    {
+      "file": "chainlink-schema-v2.md",
+      "url": "https://docs.chain.link/data-streams/reference/report-schema-v2.md",
+      "requested_at_utc": "2026-11-30T06:34:54.089928+00:00",
+      "method": "GET",
+      "authenticated": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+      "completed_at_utc": "2026-11-30T06:34:54.186926+00:00"
+    },
+    {
+      "file": "chainlink-ws.md",
+      "url": "https://docs.chain.link/data-streams/reference/data-streams-api/interface-ws.md",
+      "requested_at_utc": "2026-11-30T06:34:54.090254+00:00",
+      "method": "GET",
+      "authenticated": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+      "completed_at_utc": "2026-11-30T06:34:54.187658+00:00"
+    },
+    {
+      "file": "chainlink-auth.md",
+      "url": "https://docs.chain.link/data-streams/reference/data-streams-api/authentication.md",
+      "requested_at_utc": "2026-11-30T06:34:54.090475+00:00",
+      "method": "GET",
+      "authenticated": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+      "completed_at_utc": "2026-11-30T06:34:54.187465+00:00"
+    },
+    {
+      "file": "chainlink-discovery.md",
+      "url": "https://docs.chain.link/data-streams/reference/data-streams-api/discovery.md",
+      "requested_at_utc": "2026-11-30T06:34:54.186991+00:00",
+      "method": "GET",
+      "authenticated": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+      "completed_at_utc": "2026-11-30T06:34:54.287335+00:00"
+    },
+    {
+      "file": "chainlink-terms.html",
+      "url": "https://chain.link/terms",
+      "requested_at_utc": "2026-11-30T06:34:54.187493+00:00",
+      "method": "GET",
+      "authenticated": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+      "completed_at_utc": "2026-11-30T06:34:54.432396+00:00"
+    },
+    {
+      "file": "polybolt-asyncapi.json",
+      "url": "https://ws-live-v2.polymarket.com/asyncapi.json",
+      "requested_at_utc": "2026-11-30T06:34:54.187678+00:00",
+      "method": "GET",
+      "authenticated": false,
+      "error": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1081)>",
+      "completed_at_utc": "2026-11-30T06:34:54.633222+00:00"
+    }
+  ]
+}

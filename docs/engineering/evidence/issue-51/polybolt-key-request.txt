@@ -1,0 +1,60 @@
+Request a Chainlink API key | Polymarket Institutional
+Polymarket
+Institutional
+Compute
+New
+API Documentation
+Accuracy
+Low-Latency Access
+Chainlink API Key
+Get Started
+Request a Chainlink API key
+Get a Chainlink API key at no cost through Polymarket. Submit your details, and our team will verify your account and reach out with your key.
+Name of business entity
+Full name
+Job title
+Email
+Wallet address
+Other contact
+(optional)
+Telegram, WhatsApp, Signal, or Slack.
+App
+Choose app
+Telegram
+WhatsApp
+Signal
+Slack
+Username or number
+Platforms
+Select all you'll make markets on. One API key covers both.
+US
+DeFi
+Leave this field empty
+Request API Key
+Polymarket
+Institutional
+Event-based derivatives, market data, and institutional access for teams building on real-time probability signals.
+Get Started
+Compute
+API Documentation
+Development SDKs
+Maker Rebates Program
+Low-Latency Access
+Chainlink API Key
+Polymarket
+Accuracy
+Activity
+Press
+Help and Security
+Availability
+Help Center
+Status
+Legal
+Privacy Policy
+Terms of Service
+©
+2026
+Polymarket Institutional. All rights reserved.
+Terms of Use
+Privacy Policy
+Polymarket
