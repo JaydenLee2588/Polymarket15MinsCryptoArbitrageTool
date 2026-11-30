@@ -28,3 +28,6 @@ logs/
 
 # MacOS
 .DS_Store
+
+# Disposable local verification evidence
+.local-ci/

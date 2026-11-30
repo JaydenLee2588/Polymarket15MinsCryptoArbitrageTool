@@ -1,0 +1,29 @@
+2026-11-30T04:48:30Z
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.5 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+Linux aarch64
+go version go1.27.4 linux/arm64
+linux
+arm64
+1
+local
+-mod=readonly
+off
+off
+off
+/root/go/pkg/mod
+gcc (Ubuntu 13.3.0-6ubuntu2~24.04.1) 13.3.0
+Race support: linux/arm64, CGO_ENABLED=1, gcc present; actual result in race log.
+Network interfaces:
+Iface	Destination	Gateway 	Flags	RefCnt	Use	Metric	Mask		MTU	Window	IRTT                                                       
