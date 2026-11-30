@@ -1,0 +1,9 @@
+{
+  "response_type": "dict",
+  "top_level_keys": [
+    "data",
+    "pagination"
+  ],
+  "count": null,
+  "first_item_keys": null
+}

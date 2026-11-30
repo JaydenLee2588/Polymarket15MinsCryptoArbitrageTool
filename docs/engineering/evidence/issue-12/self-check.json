@@ -1,0 +1,24 @@
+{
+  "checked_at_utc": "2026-11-30T04:52:25.066377+00:00",
+  "result": "PASS",
+  "checks": {
+    "all_json_parse": true,
+    "exact_body_hashes_match_manifest": true,
+    "four_market_versions_fees_windows_and_book_ids_match": true,
+    "reported_http_statuses_match": true,
+    "fourteen_checklist_rows_present": true,
+    "relative_markdown_links_resolve": true,
+    "changes_limited_to_issue12_docs": true,
+    "git_diff_check": true
+  },
+  "acceptance": "Issue #12 documentation deliverable only; external integration readiness remains PARTIAL; no independent review performed",
+  "not_run": [
+    "Go build/test/race (documentation only)",
+    "Authenticated subscriptions",
+    "Wallet position reconciliation",
+    "Orders/cancellations/redemptions/approvals",
+    "Purchases or paid API calls"
+  ],
+  "token_usage": "UNAVAILABLE",
+  "quota_usage": "UNAVAILABLE"
+}

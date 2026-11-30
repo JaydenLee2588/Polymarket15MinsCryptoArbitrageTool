@@ -1,0 +1,1131 @@
+{
+  "research_start_utc": "2026-11-30T04:43:08Z",
+  "implementation_base": "585ff47cf742a3393bf20ace9e96b9fab1ba3630",
+  "audit_base": "3b758f0",
+  "sdk_commit": "2a3f0b02b46de77afee2364881e0256eab4d75cb",
+  "requests": [
+    {
+      "file": "changelog__predictions.md",
+      "url": "https://docs.polymarket.com/changelog/predictions.md",
+      "final_url": "https://docs.polymarket.com/changelog/predictions.md",
+      "checked_at_utc": "2026-11-30T04:44:36.378524+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "text/markdown; charset=utf-8",
+        "date": "Mon, 30 Nov 2026 04:44:36 GMT",
+        "link": "</llms.txt>; rel=\"llms-txt\", </llms-full.txt>; rel=\"llms-full-txt\", </.well-known/api-catalog>; rel=\"api-catalog\", </.well-known/mcp/server-card.json>; rel=\"mcp-server-card\", </.well-known/agent-card.json>; rel=\"agent-card\", </.well-known/agent-skills/index.json>; rel=\"agent-skills\""
+      },
+      "sha256": "b5ff132c58d0ef96f1ac8c76a07af72839eb3ee5de4c9ccb8db988df35c028e6",
+      "bytes": 40900,
+      "retained_as": "official-sources.md",
+      "source_line_ranges": [
+        [
+          9,
+          98
+        ],
+        [
+          116,
+          121
+        ],
+        [
+          183,
+          198
+        ],
+        [
+          209,
+          231
+        ],
+        [
+          240,
+          246
+        ],
+        [
+          300,
+          349
+        ]
+      ],
+      "retention": "verbatim excerpts; sha256 identifies original downloaded body"
+    },
+    {
+      "file": "v2-migration.md",
+      "url": "https://docs.polymarket.com/v2-migration.md",
+      "final_url": "https://docs.polymarket.com/v2-migration.md",
+      "checked_at_utc": "2026-11-30T04:44:36.378719+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "text/markdown; charset=utf-8",
+        "date": "Mon, 30 Nov 2026 04:44:36 GMT",
+        "link": "</llms.txt>; rel=\"llms-txt\", </llms-full.txt>; rel=\"llms-full-txt\", </.well-known/api-catalog>; rel=\"api-catalog\", </.well-known/mcp/server-card.json>; rel=\"mcp-server-card\", </.well-known/agent-card.json>; rel=\"agent-card\", </.well-known/agent-skills/index.json>; rel=\"agent-skills\""
+      },
+      "sha256": "a7ace3f02365f162a1d0d958a7342b546e6789ba74f06ebbb8f2695b48976976",
+      "bytes": 23345,
+      "retained_as": "official-sources.md",
+      "source_line_ranges": [
+        [
+          19,
+          35
+        ],
+        [
+          60,
+          80
+        ],
+        [
+          95,
+          181
+        ],
+        [
+          290,
+          315
+        ],
+        [
+          360,
+          380
+        ]
+      ],
+      "retention": "verbatim excerpts; sha256 identifies original downloaded body"
+    },
+    {
+      "file": "migrate__polymarket-v2__overview.md",
+      "url": "https://docs.polymarket.com/migrate/polymarket-v2/overview.md",
+      "final_url": "https://docs.polymarket.com/migrate/polymarket-v2/overview.md",
+      "checked_at_utc": "2026-11-30T04:44:36.378842+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "text/markdown; charset=utf-8",
+        "date": "Mon, 30 Nov 2026 04:44:36 GMT",
+        "link": "</llms.txt>; rel=\"llms-txt\", </llms-full.txt>; rel=\"llms-full-txt\", </.well-known/api-catalog>; rel=\"api-catalog\", </.well-known/mcp/server-card.json>; rel=\"mcp-server-card\", </.well-known/agent-card.json>; rel=\"agent-card\", </.well-known/agent-skills/index.json>; rel=\"agent-skills\""
+      },
+      "sha256": "3e5b1cc02d3c3fd176bbfb1a5ddee8ccecc3af468ff73ab6aaf94adb5f2436e0",
+      "bytes": 2685,
+      "retained_as": "official-sources.md",
+      "source_line_ranges": [
+        [
+          1,
+          65
+        ]
+      ],
+      "retention": "verbatim excerpts; sha256 identifies original downloaded body"
+    },
+    {
+      "file": "migrate__polymarket-v2__api-integrations.md",
+      "url": "https://docs.polymarket.com/migrate/polymarket-v2/api-integrations.md",
+      "final_url": "https://docs.polymarket.com/migrate/polymarket-v2/api-integrations.md",
+      "checked_at_utc": "2026-11-30T04:44:36.381489+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "text/markdown; charset=utf-8",
+        "date": "Mon, 30 Nov 2026 04:44:36 GMT",
+        "link": "</llms.txt>; rel=\"llms-txt\", </llms-full.txt>; rel=\"llms-full-txt\", </.well-known/api-catalog>; rel=\"api-catalog\", </.well-known/mcp/server-card.json>; rel=\"mcp-server-card\", </.well-known/agent-card.json>; rel=\"agent-card\", </.well-known/agent-skills/index.json>; rel=\"agent-skills\""
+      },
+      "sha256": "9ce9f17caf4ec112d16b5604b7ec0e334a447d2e5c6f29b955323354b60362b2",
+      "bytes": 5144,
+      "retained_as": "official-sources.md",
+      "source_line_ranges": [
+        [
+          9,
+          40
+        ],
+        [
+          93,
+          154
+        ]
+      ],
+      "retention": "verbatim excerpts; sha256 identifies original downloaded body"
+    },
+    {
+      "file": "migrate__polymarket-v2__contract-integrations.md",
+      "url": "https://docs.polymarket.com/migrate/polymarket-v2/contract-integrations.md",
+      "final_url": "https://docs.polymarket.com/migrate/polymarket-v2/contract-integrations.md",
+      "checked_at_utc": "2026-11-30T04:44:36.385853+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "text/markdown; charset=utf-8",
+        "date": "Mon, 30 Nov 2026 04:44:36 GMT",
+        "link": "</llms.txt>; rel=\"llms-txt\", </llms-full.txt>; rel=\"llms-full-txt\", </.well-known/api-catalog>; rel=\"api-catalog\", </.well-known/mcp/server-card.json>; rel=\"mcp-server-card\", </.well-known/agent-card.json>; rel=\"agent-card\", </.well-known/agent-skills/index.json>; rel=\"agent-skills\""
+      },
+      "sha256": "3d777498188e5db693d3aa95e456ede1d1b30eb1bc9d3bf77d12ec3e09be8348",
+      "bytes": 4135,
+      "retained_as": "official-sources.md",
+      "source_line_ranges": [
+        [
+          9,
+          103
+        ]
+      ],
+      "retention": "verbatim excerpts; sha256 identifies original downloaded body"
+    },
+    {
+      "file": "resources__contracts.md",
+      "url": "https://docs.polymarket.com/resources/contracts.md",
+      "final_url": "https://docs.polymarket.com/resources/contracts.md",
+      "checked_at_utc": "2026-11-30T04:44:36.387756+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "text/markdown; charset=utf-8",
+        "date": "Mon, 30 Nov 2026 04:44:36 GMT",
+        "link": "</llms.txt>; rel=\"llms-txt\", </llms-full.txt>; rel=\"llms-full-txt\", </.well-known/api-catalog>; rel=\"api-catalog\", </.well-known/mcp/server-card.json>; rel=\"mcp-server-card\", </.well-known/agent-card.json>; rel=\"agent-card\", </.well-known/agent-skills/index.json>; rel=\"agent-skills\""
+      },
+      "sha256": "3e87e2f9273eb287874794638b195846f37389caa98da8c9004629ff096b8958",
+      "bytes": 15519,
+      "retained_as": "official-sources.md",
+      "source_line_ranges": [
+        [
+          9,
+          100
+        ],
+        [
+          160,
+          180
+        ]
+      ],
+      "retention": "verbatim excerpts; sha256 identifies original downloaded body"
+    },
+    {
+      "file": "concepts__pusd.md",
+      "url": "https://docs.polymarket.com/concepts/pusd.md",
+      "final_url": "https://docs.polymarket.com/concepts/pusd.md",
+      "checked_at_utc": "2026-11-30T04:44:36.865635+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "text/markdown; charset=utf-8",
+        "date": "Mon, 30 Nov 2026 04:44:37 GMT",
+        "link": "</llms.txt>; rel=\"llms-txt\", </llms-full.txt>; rel=\"llms-full-txt\", </.well-known/api-catalog>; rel=\"api-catalog\", </.well-known/mcp/server-card.json>; rel=\"mcp-server-card\", </.well-known/agent-card.json>; rel=\"agent-card\", </.well-known/agent-skills/index.json>; rel=\"agent-skills\""
+      },
+      "sha256": "0941c9311e8a4d4fdb59e64884a25d47643ed6ba9d85235afca65a081c84bf84",
+      "bytes": 5340,
+      "retained_as": "official-sources.md",
+      "source_line_ranges": [
+        [
+          9,
+          69
+        ],
+        [
+          138,
+          168
+        ]
+      ],
+      "retention": "verbatim excerpts; sha256 identifies original downloaded body"
+    },
+    {
+      "file": "trading__fees.md",
+      "url": "https://docs.polymarket.com/trading/fees.md",
+      "final_url": "https://docs.polymarket.com/trading/fees.md",
+      "checked_at_utc": "2026-11-30T04:44:36.866770+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "text/markdown; charset=utf-8",
+        "date": "Mon, 30 Nov 2026 04:44:37 GMT",
+        "link": "</llms.txt>; rel=\"llms-txt\", </llms-full.txt>; rel=\"llms-full-txt\", </.well-known/api-catalog>; rel=\"api-catalog\", </.well-known/mcp/server-card.json>; rel=\"mcp-server-card\", </.well-known/agent-card.json>; rel=\"agent-card\", </.well-known/agent-skills/index.json>; rel=\"agent-skills\""
+      },
+      "sha256": "4883108d06e9b84be70faf4e7ebce456a9bc351ccda4241c716123eeae9657d6",
+      "bytes": 7176,
+      "retained_as": "official-sources.md",
+      "source_line_ranges": [
+        [
+          9,
+          66
+        ],
+        [
+          178,
+          200
+        ]
+      ],
+      "retention": "verbatim excerpts; sha256 identifies original downloaded body"
+    },
+    {
+      "file": "programs__maker-rebates.md",
+      "url": "https://docs.polymarket.com/programs/maker-rebates.md",
+      "final_url": "https://docs.polymarket.com/programs/maker-rebates.md",
+      "checked_at_utc": "2026-11-30T04:44:36.866952+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "text/markdown; charset=utf-8",
+        "date": "Mon, 30 Nov 2026 04:44:37 GMT",
+        "link": "</llms.txt>; rel=\"llms-txt\", </llms-full.txt>; rel=\"llms-full-txt\", </.well-known/api-catalog>; rel=\"api-catalog\", </.well-known/mcp/server-card.json>; rel=\"mcp-server-card\", </.well-known/agent-card.json>; rel=\"agent-card\", </.well-known/agent-skills/index.json>; rel=\"agent-skills\""
+      },
+      "sha256": "cd479fd19808195ac27a0752561282d8e8aae228845d0332cd4bc460d9ccc5f2",
+      "bytes": 9696,
+      "retained_as": "official-sources.md",
+      "source_line_ranges": [
+        [
+          9,
+          35
+        ],
+        [
+          130,
+          205
+        ]
+      ],
+      "retention": "verbatim excerpts; sha256 identifies original downloaded body"
+    },
+    {
+      "file": "market-data__discover-markets.md",
+      "url": "https://docs.polymarket.com/market-data/discover-markets.md",
+      "final_url": "https://docs.polymarket.com/market-data/discover-markets.md",
+      "checked_at_utc": "2026-11-30T04:44:36.878903+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "text/markdown; charset=utf-8",
+        "date": "Mon, 30 Nov 2026 04:44:37 GMT",
+        "link": "</llms.txt>; rel=\"llms-txt\", </llms-full.txt>; rel=\"llms-full-txt\", </.well-known/api-catalog>; rel=\"api-catalog\", </.well-known/mcp/server-card.json>; rel=\"mcp-server-card\", </.well-known/agent-card.json>; rel=\"agent-card\", </.well-known/agent-skills/index.json>; rel=\"agent-skills\""
+      },
+      "sha256": "174ba66a6e5f8cb81a819c7b8b13d97390086a193e2343d0bd241be9af4d10ac",
+      "bytes": 59598,
+      "retained_as": "official-sources.md",
+      "source_line_ranges": [
+        [
+          449,
+          483
+        ]
+      ],
+      "retention": "verbatim excerpts; sha256 identifies original downloaded body"
+    },
+    {
+      "file": "market-data__market-details.md",
+      "url": "https://docs.polymarket.com/market-data/market-details.md",
+      "final_url": "https://docs.polymarket.com/market-data/market-details.md",
+      "checked_at_utc": "2026-11-30T04:44:36.885845+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "text/markdown; charset=utf-8",
+        "date": "Mon, 30 Nov 2026 04:44:37 GMT",
+        "link": "</llms.txt>; rel=\"llms-txt\", </llms-full.txt>; rel=\"llms-full-txt\", </.well-known/api-catalog>; rel=\"api-catalog\", </.well-known/mcp/server-card.json>; rel=\"mcp-server-card\", </.well-known/agent-card.json>; rel=\"agent-card\", </.well-known/agent-skills/index.json>; rel=\"agent-skills\""
+      },
+      "sha256": "3d0aae3acc0290b2dd8175a7f6f5298185b61f77dff5c04171011d2590cc759e",
+      "bytes": 29558,
+      "retained_as": "official-sources.md",
+      "source_line_ranges": [
+        [
+          324,
+          335
+        ],
+        [
+          662,
+          674
+        ],
+        [
+          822,
+          829
+        ]
+      ],
+      "retention": "verbatim excerpts; sha256 identifies original downloaded body"
+    },
+    {
+      "file": "market-data__realtime-data.md",
+      "url": "https://docs.polymarket.com/market-data/realtime-data.md",
+      "final_url": "https://docs.polymarket.com/market-data/realtime-data.md",
+      "checked_at_utc": "2026-11-30T04:44:36.898150+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "text/markdown; charset=utf-8",
+        "date": "Mon, 30 Nov 2026 04:44:37 GMT",
+        "link": "</llms.txt>; rel=\"llms-txt\", </llms-full.txt>; rel=\"llms-full-txt\", </.well-known/api-catalog>; rel=\"api-catalog\", </.well-known/mcp/server-card.json>; rel=\"mcp-server-card\", </.well-known/agent-card.json>; rel=\"agent-card\", </.well-known/agent-skills/index.json>; rel=\"agent-skills\""
+      },
+      "sha256": "a892315113ff75b8d9c3e29e246e6d9f205ab1039f01553abc660b1c92317c12",
+      "bytes": 63589,
+      "retention": "transport metadata and original body hash only; unrelated payload, challenge body or discovery response omitted"
+    },
+    {
+      "file": "migrate__data-api-v1-to-v2.md",
+      "url": "https://docs.polymarket.com/migrate/data-api-v1-to-v2.md",
+      "final_url": "https://docs.polymarket.com/migrate/data-api-v1-to-v2.md",
+      "checked_at_utc": "2026-11-30T04:44:37.349252+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "text/markdown; charset=utf-8",
+        "date": "Mon, 30 Nov 2026 04:44:37 GMT",
+        "link": "</llms.txt>; rel=\"llms-txt\", </llms-full.txt>; rel=\"llms-full-txt\", </.well-known/api-catalog>; rel=\"api-catalog\", </.well-known/mcp/server-card.json>; rel=\"mcp-server-card\", </.well-known/agent-card.json>; rel=\"agent-card\", </.well-known/agent-skills/index.json>; rel=\"agent-skills\""
+      },
+      "sha256": "d7ca679fea29966a2c2695e4b1b8256d6a7e88512dafb9f6cfa2030691570970",
+      "bytes": 5326,
+      "retained_as": "official-sources.md",
+      "source_line_ranges": [
+        [
+          1,
+          140
+        ]
+      ],
+      "retention": "verbatim excerpts; sha256 identifies original downloaded body"
+    },
+    {
+      "file": "api-reference__live-data__overview.md",
+      "url": "https://docs.polymarket.com/api-reference/live-data/overview.md",
+      "final_url": "https://docs.polymarket.com/api-reference/live-data/overview.md",
+      "checked_at_utc": "2026-11-30T04:44:37.351643+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "text/markdown; charset=utf-8",
+        "date": "Mon, 30 Nov 2026 04:44:37 GMT",
+        "link": "</llms.txt>; rel=\"llms-txt\", </llms-full.txt>; rel=\"llms-full-txt\", </.well-known/api-catalog>; rel=\"api-catalog\", </.well-known/mcp/server-card.json>; rel=\"mcp-server-card\", </.well-known/agent-card.json>; rel=\"agent-card\", </.well-known/agent-skills/index.json>; rel=\"agent-skills\""
+      },
+      "sha256": "84b8f7f987e305b163e994cdbf114c35aad3ad8edb4a1e03c214a9498fa23492",
+      "bytes": 16795,
+      "retained_as": "official-sources.md",
+      "source_line_ranges": [
+        [
+          9,
+          76
+        ],
+        [
+          124,
+          139
+        ],
+        [
+          197,
+          220
+        ],
+        [
+          339,
+          355
+        ],
+        [
+          375,
+          388
+        ],
+        [
+          423,
+          455
+        ]
+      ],
+      "retention": "verbatim excerpts; sha256 identifies original downloaded body"
+    },
+    {
+      "file": "api-reference__wss__polybolt.md",
+      "url": "https://docs.polymarket.com/api-reference/wss/polybolt.md",
+      "final_url": "https://docs.polymarket.com/api-reference/wss/polybolt.md",
+      "checked_at_utc": "2026-11-30T04:44:37.363879+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "text/markdown; charset=utf-8",
+        "date": "Mon, 30 Nov 2026 04:44:37 GMT",
+        "link": "</llms.txt>; rel=\"llms-txt\", </llms-full.txt>; rel=\"llms-full-txt\", </.well-known/api-catalog>; rel=\"api-catalog\", </.well-known/mcp/server-card.json>; rel=\"mcp-server-card\", </.well-known/agent-card.json>; rel=\"agent-card\", </.well-known/agent-skills/index.json>; rel=\"agent-skills\""
+      },
+      "sha256": "7cf98d1e7dad369781cdd4a53e411c8dc4e6bea7f161649a2bb8a99905187b8a",
+      "bytes": 174466,
+      "retention": "transport metadata and original body hash only; unrelated payload, challenge body or discovery response omitted"
+    },
+    {
+      "file": "getting-started__sdks-apis.md",
+      "url": "https://docs.polymarket.com/getting-started/sdks-apis.md",
+      "final_url": "https://docs.polymarket.com/getting-started/sdks-apis.md",
+      "checked_at_utc": "2026-11-30T04:44:37.367753+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "text/markdown; charset=utf-8",
+        "date": "Mon, 30 Nov 2026 04:44:37 GMT",
+        "link": "</llms.txt>; rel=\"llms-txt\", </llms-full.txt>; rel=\"llms-full-txt\", </.well-known/api-catalog>; rel=\"api-catalog\", </.well-known/mcp/server-card.json>; rel=\"mcp-server-card\", </.well-known/agent-card.json>; rel=\"agent-card\", </.well-known/agent-skills/index.json>; rel=\"agent-skills\""
+      },
+      "sha256": "7ba579af7301d38927fe980c066670ae393e6816beed8ccc210a21264e31555b",
+      "bytes": 1958,
+      "retained_as": "official-sources.md",
+      "source_line_ranges": [
+        [
+          1,
+          60
+        ]
+      ],
+      "retention": "verbatim excerpts; sha256 identifies original downloaded body"
+    },
+    {
+      "file": "migrate__clob-sdk-to-unified-sdk.md",
+      "url": "https://docs.polymarket.com/migrate/clob-sdk-to-unified-sdk.md",
+      "final_url": "https://docs.polymarket.com/migrate/clob-sdk-to-unified-sdk.md",
+      "checked_at_utc": "2026-11-30T04:44:37.423757+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "text/markdown; charset=utf-8",
+        "date": "Mon, 30 Nov 2026 04:44:38 GMT",
+        "link": "</llms.txt>; rel=\"llms-txt\", </llms-full.txt>; rel=\"llms-full-txt\", </.well-known/api-catalog>; rel=\"api-catalog\", </.well-known/mcp/server-card.json>; rel=\"mcp-server-card\", </.well-known/agent-card.json>; rel=\"agent-card\", </.well-known/agent-skills/index.json>; rel=\"agent-skills\""
+      },
+      "sha256": "51fe5a212bc0b51aadb615fdd4483180ef3acab1f030cdeb842eebfb308c3459",
+      "bytes": 58779,
+      "retained_as": "official-sources.md",
+      "source_line_ranges": [
+        [
+          1940,
+          1967
+        ]
+      ],
+      "retention": "verbatim excerpts; sha256 identifies original downloaded body"
+    },
+    {
+      "file": "chainlink-twap.html",
+      "url": "https://docs.chain.link/data-streams/concepts/twap-streams",
+      "final_url": "https://docs.chain.link/data-streams/concepts/twap-streams",
+      "checked_at_utc": "2026-11-30T04:44:37.437650+00:00",
+      "status": 200,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 04:44:38 GMT",
+        "content-type": "text/html; charset=utf-8",
+        "link": "</data-streams/concepts/twap-streams.md>; rel=\"alternate\"; type=\"text/markdown\""
+      },
+      "sha256": "8d374265fde995568ccbd530c7fb6d5b5b2399742cbc2d759f082c0f5b2c9202",
+      "bytes": 351411,
+      "retention": "transport metadata and original body hash only; unrelated payload, challenge body or discovery response omitted"
+    },
+    {
+      "file": "binance-change.html",
+      "url": "https://developers.binance.com/docs/derivatives/usds-margined-futures/websocket-market-streams/Important-WebSocket-Change-Notice",
+      "final_url": "https://developers.binance.com/en/docs/products/derivatives-trading-usds-futures/websocket-market-streams/Important-WebSocket-Change-Notice",
+      "checked_at_utc": "2026-11-30T04:44:37.821261+00:00",
+      "status": 202,
+      "headers": {
+        "content-type": "text/html; charset=UTF-8",
+        "date": "Mon, 30 Nov 2026 04:44:38 GMT"
+      },
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "retention": "transport metadata and original body hash only; unrelated payload, challenge body or discovery response omitted"
+    },
+    {
+      "file": "data-v2-openapi.json",
+      "url": "https://data-api.polymarket.com/v2/openapi.json",
+      "final_url": "https://data-api.polymarket.com/v2/openapi.json",
+      "checked_at_utc": "2026-11-30T04:44:37.839546+00:00",
+      "status": 200,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 04:44:38 GMT",
+        "content-type": "application/json"
+      },
+      "sha256": "bf2d698f56483ddd1bd5914f1dc2ec9585caa1334c79e545bd2ae4749a609579",
+      "bytes": 169470,
+      "retention": "exact public OpenAPI body",
+      "retained_as": "data-v2-openapi.json"
+    },
+    {
+      "file": "gamma-btc.json",
+      "url": "https://gamma-api.polymarket.com/markets?slug=btc-updown-15m-1796013000",
+      "final_url": "https://gamma-api.polymarket.com/markets?slug=btc-updown-15m-1796013000",
+      "checked_at_utc": "2026-11-30T04:44:37.976744+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "deprecation": "true",
+        "sunset": "Fri, 01 May 2026 00:00:00 GMT",
+        "date": "Mon, 30 Nov 2026 04:42:26 GMT"
+      },
+      "sha256": "42437d16693ec39d98b5cf22e4f8238535393c34a2f426e8e37bb34261384f2d",
+      "bytes": 5637,
+      "retained_as": "gamma-btc.json",
+      "retention": "exact body, except Data trades retain schema only (no participant records)"
+    },
+    {
+      "file": "gamma-eth.json",
+      "url": "https://gamma-api.polymarket.com/markets?slug=eth-updown-15m-1796013000",
+      "final_url": "https://gamma-api.polymarket.com/markets?slug=eth-updown-15m-1796013000",
+      "checked_at_utc": "2026-11-30T04:44:37.979498+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "deprecation": "true",
+        "sunset": "Fri, 01 May 2026 00:00:00 GMT",
+        "date": "Mon, 30 Nov 2026 04:42:29 GMT"
+      },
+      "sha256": "8704c5f508ba99eec16ac437966e02952ae5db3d1d8f09dad2ed73c0049ce7dd",
+      "bytes": 5569,
+      "retained_as": "gamma-eth.json",
+      "retention": "exact body, except Data trades retain schema only (no participant records)"
+    },
+    {
+      "file": "gamma-sol.json",
+      "url": "https://gamma-api.polymarket.com/markets?slug=sol-updown-15m-1796013000",
+      "final_url": "https://gamma-api.polymarket.com/markets?slug=sol-updown-15m-1796013000",
+      "checked_at_utc": "2026-11-30T04:44:37.993596+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "deprecation": "true",
+        "sunset": "Fri, 01 May 2026 00:00:00 GMT",
+        "date": "Mon, 30 Nov 2026 04:42:25 GMT"
+      },
+      "sha256": "af6f35ff90923a7f0dc6ec7af44fd3dd1d477977e759dcb2679107cb757666bf",
+      "bytes": 5967,
+      "retained_as": "gamma-sol.json",
+      "retention": "exact body, except Data trades retain schema only (no participant records)"
+    },
+    {
+      "file": "gamma-xrp.json",
+      "url": "https://gamma-api.polymarket.com/markets?slug=xrp-updown-15m-1796013000",
+      "final_url": "https://gamma-api.polymarket.com/markets?slug=xrp-updown-15m-1796013000",
+      "checked_at_utc": "2026-11-30T04:44:38.012647+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "deprecation": "true",
+        "sunset": "Fri, 01 May 2026 00:00:00 GMT",
+        "date": "Mon, 30 Nov 2026 04:40:45 GMT"
+      },
+      "sha256": "39721dcaef0b9353af44f0c301012f6892b74f797afebfd8afca8315facea1e0",
+      "bytes": 5907,
+      "retained_as": "gamma-xrp.json",
+      "retention": "exact body, except Data trades retain schema only (no participant records)"
+    },
+    {
+      "file": "gamma-events.json",
+      "url": "https://gamma-api.polymarket.com/events?limit=1&active=true&closed=false",
+      "final_url": "https://gamma-api.polymarket.com/events?limit=1&active=true&closed=false",
+      "checked_at_utc": "2026-11-30T04:44:38.254943+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "deprecation": "true",
+        "sunset": "Fri, 01 May 2026 00:00:00 GMT",
+        "date": "Mon, 30 Nov 2026 04:44:38 GMT"
+      },
+      "sha256": "e1f647ba1b99c48235b5d8d8d80b6fac7fb4bf0fa3f6ea4f7929358753f24eb5",
+      "bytes": 26065,
+      "retention": "transport metadata and original body hash only; unrelated payload, challenge body or discovery response omitted"
+    },
+    {
+      "file": "data-legacy-trades.json",
+      "url": "https://data-api.polymarket.com/trades?limit=1",
+      "final_url": "https://data-api.polymarket.com/trades?limit=1",
+      "checked_at_utc": "2026-11-30T04:44:38.257931+00:00",
+      "status": 410,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 04:44:38 GMT",
+        "content-type": "application/json"
+      },
+      "sha256": "a4c5ebfe583778f48f70dded64c0aea25d77b72412a5be7671ab4cb19d9c3a3a",
+      "bytes": 141,
+      "retained_as": "data-legacy-trades.json",
+      "retention": "exact body, except Data trades retain schema only (no participant records)"
+    },
+    {
+      "file": "data-v2-trades.json",
+      "url": "https://data-api.polymarket.com/v2/trades?limit=1",
+      "final_url": "https://data-api.polymarket.com/v2/trades?limit=1",
+      "checked_at_utc": "2026-11-30T04:44:38.270194+00:00",
+      "status": 200,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 04:44:38 GMT",
+        "content-type": "application/json"
+      },
+      "sha256": "5e2c56bfde242e350a7b59a4e7bbbf5bbf86d98cbe2f3df72c5d980730a5d6a9",
+      "bytes": 129,
+      "retained_as": "data-v2-trades.json",
+      "retention": "exact body, except Data trades retain schema only (no participant records)"
+    },
+    {
+      "file": "gamma-keyset.json",
+      "url": "https://gamma-api.polymarket.com/events/keyset?closed=false&limit=1",
+      "final_url": "https://gamma-api.polymarket.com/events/keyset?closed=false&limit=1",
+      "checked_at_utc": "2026-11-30T04:45:48.413880+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Mon, 30 Nov 2026 04:45:49 GMT"
+      },
+      "sha256": "3883628eeffb3d65723edd0809542169d5fd4791abe81963997fa65cdab84dc9",
+      "bytes": 26308,
+      "retention": "transport metadata and original body hash only; unrelated payload, challenge body or discovery response omitted"
+    },
+    {
+      "file": "gamma-sol-by-id.json",
+      "url": "https://gamma-api.polymarket.com/markets/7441001",
+      "final_url": "https://gamma-api.polymarket.com/markets/7441001",
+      "checked_at_utc": "2026-11-30T04:45:48.415304+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "application/json",
+        "date": "Mon, 30 Nov 2026 04:45:00 GMT"
+      },
+      "sha256": "509eb3b13656c14381f68a978d506224f6e164fc76ed0449b4175448512aa4e0",
+      "bytes": 3657,
+      "retained_as": "gamma-sol-by-id.json",
+      "retention": "exact body, except Data trades retain schema only (no participant records)"
+    },
+    {
+      "file": "binance-current.html",
+      "url": "https://developers.binance.com/en/docs/products/derivatives-trading-usds-futures/websocket-market-streams/Important-WebSocket-Change-Notice",
+      "final_url": "https://developers.binance.com/en/docs/products/derivatives-trading-usds-futures/websocket-market-streams/Important-WebSocket-Change-Notice",
+      "checked_at_utc": "2026-11-30T04:45:48.416885+00:00",
+      "status": 202,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 04:45:48 GMT",
+        "content-type": "text/html; charset=UTF-8"
+      },
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0,
+      "retention": "transport metadata and original body hash only; unrelated payload, challenge body or discovery response omitted"
+    },
+    {
+      "file": "chainlink-billing.md",
+      "url": "https://docs.chain.link/data-streams/billing.md",
+      "final_url": "https://docs.chain.link/data-streams/billing.md",
+      "checked_at_utc": "2026-11-30T04:45:48.417756+00:00",
+      "status": 200,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 04:45:49 GMT",
+        "content-type": "text/markdown; charset=utf-8"
+      },
+      "sha256": "2204f1f225aabd4a62380f0bd662e9c1d714a2fdc99a1fa7fb455716946a1a1f",
+      "bytes": 787,
+      "retained_as": "official-sources.md",
+      "source_line_ranges": [
+        [
+          1,
+          30
+        ]
+      ],
+      "retention": "verbatim excerpts; sha256 identifies original downloaded body"
+    },
+    {
+      "file": "chainlink-limits.md",
+      "url": "https://docs.chain.link/data-streams/rate-limits.md",
+      "final_url": "https://docs.chain.link/data-streams/rate-limits.md",
+      "checked_at_utc": "2026-11-30T04:45:48.418021+00:00",
+      "status": 200,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 04:45:49 GMT",
+        "content-type": "text/markdown; charset=utf-8"
+      },
+      "sha256": "888ea6f880f1ecca6315d5acb81225832cabf85137097622f0fcc3f944c0ed99",
+      "bytes": 2740,
+      "retained_as": "official-sources.md",
+      "source_line_ranges": [
+        [
+          1,
+          70
+        ]
+      ],
+      "retention": "verbatim excerpts; sha256 identifies original downloaded body"
+    },
+    {
+      "file": "chainlink-direct.md",
+      "url": "https://docs.chain.link/data-streams/tutorials/go-sdk-stream.md",
+      "final_url": "https://docs.chain.link/data-streams/tutorials/go-sdk-stream.md",
+      "checked_at_utc": "2026-11-30T04:45:48.419271+00:00",
+      "status": 200,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 04:45:49 GMT",
+        "content-type": "text/markdown; charset=utf-8"
+      },
+      "sha256": "e5ef79c9e546701738d4c45a50dbcc57c24653b256045e66881a2505ba8f11a8",
+      "bytes": 30016,
+      "retention": "transport metadata and original body hash only; unrelated payload, challenge body or discovery response omitted"
+    },
+    {
+      "file": "chainlink-twap.md",
+      "url": "https://docs.chain.link/data-streams/concepts/twap-streams.md",
+      "final_url": "https://docs.chain.link/data-streams/concepts/twap-streams.md",
+      "checked_at_utc": "2026-11-30T04:45:48.750999+00:00",
+      "status": 200,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 04:45:49 GMT",
+        "content-type": "text/markdown; charset=utf-8"
+      },
+      "sha256": "bb5c38420a903e939f8fca79ea4b5cab3f4f489f987474836fc61dc3536e2aea",
+      "bytes": 1353,
+      "retained_as": "official-sources.md",
+      "source_line_ranges": [
+        [
+          1,
+          60
+        ]
+      ],
+      "retention": "verbatim excerpts; sha256 identifies original downloaded body"
+    },
+    {
+      "file": "clob-sdk-head.json",
+      "url": "https://api.github.com/repos/Polymarket/clob-client-v2/commits/main",
+      "final_url": "https://api.github.com/repos/Polymarket/clob-client-v2/commits/main",
+      "checked_at_utc": "2026-11-30T04:45:48.861163+00:00",
+      "status": 200,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 04:45:49 GMT",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "sha256": "b02c961c5aee3135a7413ca6efdc34aa33f01db380c75defc544da37d84ab235",
+      "bytes": 5810,
+      "retention": "transport metadata and original body hash only; unrelated payload, challenge body or discovery response omitted"
+    },
+    {
+      "file": "taker-rebates.md",
+      "url": "https://docs.polymarket.com/programs/taker-rebates.md",
+      "final_url": "https://docs.polymarket.com/programs/taker-rebates.md",
+      "checked_at_utc": "2026-11-30T04:45:48.868150+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "text/markdown; charset=utf-8",
+        "date": "Mon, 30 Nov 2026 04:45:49 GMT",
+        "link": "</llms.txt>; rel=\"llms-txt\", </llms-full.txt>; rel=\"llms-full-txt\", </.well-known/api-catalog>; rel=\"api-catalog\", </.well-known/mcp/server-card.json>; rel=\"mcp-server-card\", </.well-known/agent-card.json>; rel=\"agent-card\", </.well-known/agent-skills/index.json>; rel=\"agent-skills\""
+      },
+      "sha256": "b9207f0419d3329a2545a55ac8bf81db61895a9a9f1f80ad40361d39b344df8c",
+      "bytes": 9228,
+      "retained_as": "official-sources.md",
+      "source_line_ranges": [
+        [
+          7,
+          15
+        ],
+        [
+          60,
+          80
+        ]
+      ],
+      "retention": "verbatim excerpts; sha256 identifies original downloaded body"
+    },
+    {
+      "file": "gamma-market-schema.md",
+      "url": "https://docs.polymarket.com/api-reference/markets/get-market-by-id.md",
+      "final_url": "https://docs.polymarket.com/api-reference/markets/get-market-by-id.md",
+      "checked_at_utc": "2026-11-30T04:45:48.920911+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "text/markdown; charset=utf-8",
+        "date": "Mon, 30 Nov 2026 04:45:49 GMT",
+        "link": "</llms.txt>; rel=\"llms-txt\", </llms-full.txt>; rel=\"llms-full-txt\", </.well-known/api-catalog>; rel=\"api-catalog\", </.well-known/mcp/server-card.json>; rel=\"mcp-server-card\", </.well-known/agent-card.json>; rel=\"agent-card\", </.well-known/agent-skills/index.json>; rel=\"agent-skills\""
+      },
+      "sha256": "72e819ee334356a78074ff57e4a42ae9b9ba0746e30d49cfc75362419275e4be",
+      "bytes": 28148,
+      "retained_as": "official-sources.md",
+      "source_line_ranges": [
+        [
+          94,
+          98
+        ],
+        [
+          110,
+          114
+        ],
+        [
+          362,
+          381
+        ],
+        [
+          478,
+          485
+        ]
+      ],
+      "retention": "verbatim excerpts; sha256 identifies original downloaded body"
+    },
+    {
+      "file": "gamma-keyset-schema.md",
+      "url": "https://docs.polymarket.com/api-reference/events/list-events-keyset.md",
+      "final_url": "https://docs.polymarket.com/api-reference/events/list-events-keyset.md",
+      "checked_at_utc": "2026-11-30T04:45:48.989034+00:00",
+      "status": 404,
+      "headers": {
+        "content-type": "text/markdown; charset=utf-8",
+        "date": "Mon, 30 Nov 2026 04:45:49 GMT",
+        "link": "</llms.txt>; rel=\"llms-txt\", </llms-full.txt>; rel=\"llms-full-txt\", </.well-known/api-catalog>; rel=\"api-catalog\", </.well-known/mcp/server-card.json>; rel=\"mcp-server-card\", </.well-known/agent-card.json>; rel=\"agent-card\", </.well-known/agent-skills/index.json>; rel=\"agent-skills\""
+      },
+      "sha256": "fbe220807a1db743401d1b3389da1cc7a9613c09d2f5d552575167a096b055e9",
+      "bytes": 572,
+      "retention": "transport metadata and original body hash only; unrelated payload, challenge body or discovery response omitted"
+    },
+    {
+      "file": "book-btc.json",
+      "url": "https://clob.polymarket.com/book?token_id=55852477914444704769532085806247933469557747230620101757157266422151154652621",
+      "final_url": "https://clob.polymarket.com/book?token_id=55852477914444704769532085806247933469557747230620101757157266422151154652621",
+      "checked_at_utc": "2026-11-30T04:45:49.098049+00:00",
+      "status": 200,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 04:45:49 GMT",
+        "content-type": "application/json"
+      },
+      "sha256": "06411f69f397da8ba374d036d3028b81ecd04052d5a36bde83d57fe104883335",
+      "bytes": 1801,
+      "retained_as": "book-btc.json",
+      "retention": "exact body, except Data trades retain schema only (no participant records)"
+    },
+    {
+      "file": "book-eth.json",
+      "url": "https://clob.polymarket.com/book?token_id=97166183429620627399300117836241676891037250846212871226340551277276488597625",
+      "final_url": "https://clob.polymarket.com/book?token_id=97166183429620627399300117836241676891037250846212871226340551277276488597625",
+      "checked_at_utc": "2026-11-30T04:45:49.115630+00:00",
+      "status": 200,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 04:45:49 GMT",
+        "content-type": "application/json"
+      },
+      "sha256": "067d9a88adf38d4f0b548dcde768dffd5979db3d1ef0434d44065004f26ff678",
+      "bytes": 1750,
+      "retained_as": "book-eth.json",
+      "retention": "exact body, except Data trades retain schema only (no participant records)"
+    },
+    {
+      "file": "book-sol.json",
+      "url": "https://clob.polymarket.com/book?token_id=586533780524835340084281202157424010750781983151225183295626862240202752000",
+      "final_url": "https://clob.polymarket.com/book?token_id=586533780524835340084281202157424010750781983151225183295626862240202752000",
+      "checked_at_utc": "2026-11-30T04:45:49.353202+00:00",
+      "status": 200,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 04:45:49 GMT",
+        "content-type": "application/json"
+      },
+      "sha256": "25ebc898083b8e716b1d0571814072e3ab986837a6f480b961c8b9d9a097d678",
+      "bytes": 393,
+      "retained_as": "book-sol.json",
+      "retention": "exact body, except Data trades retain schema only (no participant records)"
+    },
+    {
+      "file": "book-xrp.json",
+      "url": "https://clob.polymarket.com/book?token_id=872762250450916294737110578196221352271285199817047837481443812744202551296",
+      "final_url": "https://clob.polymarket.com/book?token_id=872762250450916294737110578196221352271285199817047837481443812744202551296",
+      "checked_at_utc": "2026-11-30T04:45:49.392474+00:00",
+      "status": 200,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 04:45:49 GMT",
+        "content-type": "application/json"
+      },
+      "sha256": "c731084edd3514a98b215b4ba803d4bc70d507a9958646b2a338186fa6ec34af",
+      "bytes": 362,
+      "retained_as": "book-xrp.json",
+      "retention": "exact body, except Data trades retain schema only (no participant records)"
+    },
+    {
+      "file": "sdk-tree.json",
+      "url": "https://api.github.com/repos/Polymarket/clob-client-v2/git/trees/2a3f0b02b46de77afee2364881e0256eab4d75cb?recursive=1",
+      "final_url": "https://api.github.com/repos/Polymarket/clob-client-v2/git/trees/2a3f0b02b46de77afee2364881e0256eab4d75cb?recursive=1",
+      "checked_at_utc": "2026-11-30T04:46:09.422870+00:00",
+      "status": 200,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 04:46:10 GMT",
+        "content-type": "application/json; charset=utf-8"
+      },
+      "sha256": "10cc0cc2322dd71ab73299ea3834d06900d91ffc808d06198ff6757fc0d6e4c1",
+      "bytes": 54575,
+      "retention": "transport metadata and original body hash only; unrelated payload, challenge body or discovery response omitted"
+    },
+    {
+      "file": "binance-doc.md",
+      "url": "https://developers.binance.com/en/docs/products/derivatives-trading-usds-futures/websocket-market-streams/Important-WebSocket-Change-Notice.md",
+      "final_url": "https://developers.binance.com/en/docs/products/derivatives-trading-usds-futures/websocket-market-streams/Important-WebSocket-Change-Notice.md",
+      "checked_at_utc": "2026-11-30T04:46:10.104718+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "application/octet-stream",
+        "date": "Mon, 30 Nov 2026 04:46:11 GMT"
+      },
+      "sha256": "7711169f43066cb169fa40d90193731630ffca43dc2c04a2c753a5814b596f5c",
+      "bytes": 4303,
+      "retained_as": "official-sources.md",
+      "source_line_ranges": [
+        [
+          1,
+          110
+        ]
+      ],
+      "retention": "verbatim excerpts; sha256 identifies original downloaded body"
+    },
+    {
+      "file": "chainlink-ws.md",
+      "url": "https://docs.chain.link/data-streams/reference/data-streams-api/interface-ws.md",
+      "final_url": "https://docs.chain.link/data-streams/reference/data-streams-api/interface-ws.md",
+      "checked_at_utc": "2026-11-30T04:46:11.004120+00:00",
+      "status": 200,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 04:46:11 GMT",
+        "content-type": "text/markdown; charset=utf-8"
+      },
+      "sha256": "415624f0987559a7d026f61b9cfe51659459fc10da8af405e38beae737d5ba62",
+      "bytes": 5370,
+      "retained_as": "official-sources.md",
+      "source_line_ranges": [
+        [
+          1,
+          80
+        ]
+      ],
+      "retention": "verbatim excerpts; sha256 identifies original downloaded body"
+    },
+    {
+      "file": "chainlink-crypto.md",
+      "url": "https://docs.chain.link/data-streams/crypto-streams.md",
+      "final_url": "https://docs.chain.link/data-streams/crypto-streams.md",
+      "checked_at_utc": "2026-11-30T04:46:11.472595+00:00",
+      "status": 200,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 04:46:11 GMT",
+        "content-type": "text/markdown; charset=utf-8"
+      },
+      "sha256": "5919393168b22bb1515c8c4f2b6296d6c418c23e834596e9c3beed6d74fa72d7",
+      "bytes": 547,
+      "retention": "transport metadata and original body hash only; unrelated payload, challenge body or discovery response omitted"
+    },
+    {
+      "file": "sdk-src__config.ts",
+      "url": "https://raw.githubusercontent.com/Polymarket/clob-client-v2/2a3f0b02b46de77afee2364881e0256eab4d75cb/src/config.ts",
+      "final_url": "https://raw.githubusercontent.com/Polymarket/clob-client-v2/2a3f0b02b46de77afee2364881e0256eab4d75cb/src/config.ts",
+      "checked_at_utc": "2026-11-30T04:46:26.398217+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "text/plain; charset=utf-8",
+        "date": "Mon, 30 Nov 2026 04:46:27 GMT"
+      },
+      "sha256": "0d91dda288097aeeb4bd936ca5993235c92e56842066475cba7217acf4c1bef6",
+      "bytes": 1709,
+      "retained_as": "official-sources.md",
+      "source_line_ranges": [
+        [
+          1,
+          50
+        ]
+      ],
+      "retention": "verbatim excerpts; sha256 identifies original downloaded body"
+    },
+    {
+      "file": "sdk-src__order-utils__model__ctfExchangeV2TypedData.ts",
+      "url": "https://raw.githubusercontent.com/Polymarket/clob-client-v2/2a3f0b02b46de77afee2364881e0256eab4d75cb/src/order-utils/model/ctfExchangeV2TypedData.ts",
+      "final_url": "https://raw.githubusercontent.com/Polymarket/clob-client-v2/2a3f0b02b46de77afee2364881e0256eab4d75cb/src/order-utils/model/ctfExchangeV2TypedData.ts",
+      "checked_at_utc": "2026-11-30T04:46:26.939605+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "text/plain; charset=utf-8",
+        "date": "Mon, 30 Nov 2026 04:46:27 GMT"
+      },
+      "sha256": "1fb10644c30c054111dfc1e9cc33bbf87dfe32374a3a54b614d9a261d2769ed5",
+      "bytes": 657,
+      "retained_as": "official-sources.md",
+      "source_line_ranges": [
+        [
+          1,
+          19
+        ]
+      ],
+      "retention": "verbatim excerpts; sha256 identifies original downloaded body"
+    },
+    {
+      "file": "sdk-src__order-utils__exchangeOrderBuilderV2.ts",
+      "url": "https://raw.githubusercontent.com/Polymarket/clob-client-v2/2a3f0b02b46de77afee2364881e0256eab4d75cb/src/order-utils/exchangeOrderBuilderV2.ts",
+      "final_url": "https://raw.githubusercontent.com/Polymarket/clob-client-v2/2a3f0b02b46de77afee2364881e0256eab4d75cb/src/order-utils/exchangeOrderBuilderV2.ts",
+      "checked_at_utc": "2026-11-30T04:46:27.234842+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "text/plain; charset=utf-8",
+        "date": "Mon, 30 Nov 2026 04:46:27 GMT"
+      },
+      "sha256": "c563d9a1689766740dd27dbf161e661d98eb6281068ae4e6f16b03c6ae313aad",
+      "bytes": 6718,
+      "retained_as": "official-sources.md",
+      "source_line_ranges": [
+        [
+          1,
+          240
+        ]
+      ],
+      "retention": "verbatim excerpts; sha256 identifies original downloaded body"
+    },
+    {
+      "file": "sdk-src__order-builder__helpers__createExchangeV3OrderFromAmounts.ts",
+      "url": "https://raw.githubusercontent.com/Polymarket/clob-client-v2/2a3f0b02b46de77afee2364881e0256eab4d75cb/src/order-builder/helpers/createExchangeV3OrderFromAmounts.ts",
+      "final_url": "https://raw.githubusercontent.com/Polymarket/clob-client-v2/2a3f0b02b46de77afee2364881e0256eab4d75cb/src/order-builder/helpers/createExchangeV3OrderFromAmounts.ts",
+      "checked_at_utc": "2026-11-30T04:46:27.805583+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "text/plain; charset=utf-8",
+        "date": "Mon, 30 Nov 2026 04:46:28 GMT"
+      },
+      "sha256": "9f9d6aae9e6dc18203725ccddb542dac867830d92336eac4eb793ad9d7bf246f",
+      "bytes": 1734,
+      "retained_as": "official-sources.md",
+      "source_line_ranges": [
+        [
+          1,
+          50
+        ]
+      ],
+      "retention": "verbatim excerpts; sha256 identifies original downloaded body"
+    },
+    {
+      "file": "sdk-src__order-utils__model__signatureTypeV2.ts",
+      "url": "https://raw.githubusercontent.com/Polymarket/clob-client-v2/2a3f0b02b46de77afee2364881e0256eab4d75cb/src/order-utils/model/signatureTypeV2.ts",
+      "final_url": "https://raw.githubusercontent.com/Polymarket/clob-client-v2/2a3f0b02b46de77afee2364881e0256eab4d75cb/src/order-utils/model/signatureTypeV2.ts",
+      "checked_at_utc": "2026-11-30T04:46:28.124700+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "text/plain; charset=utf-8",
+        "date": "Mon, 30 Nov 2026 04:46:28 GMT"
+      },
+      "sha256": "c34f4ed9712558bd7ffdacc1f9cb7918fefd8b9ab0b0ac32937a4c9f703789ae",
+      "bytes": 422,
+      "retained_as": "official-sources.md",
+      "source_line_ranges": [
+        [
+          1,
+          21
+        ]
+      ],
+      "retention": "verbatim excerpts; sha256 identifies original downloaded body"
+    },
+    {
+      "file": "sdk-package.json",
+      "url": "https://raw.githubusercontent.com/Polymarket/clob-client-v2/2a3f0b02b46de77afee2364881e0256eab4d75cb/package.json",
+      "final_url": "https://raw.githubusercontent.com/Polymarket/clob-client-v2/2a3f0b02b46de77afee2364881e0256eab4d75cb/package.json",
+      "checked_at_utc": "2026-11-30T04:46:28.446128+00:00",
+      "status": 200,
+      "headers": {
+        "content-type": "text/plain; charset=utf-8",
+        "date": "Mon, 30 Nov 2026 04:46:28 GMT"
+      },
+      "sha256": "f110006b098eac5c730e6cd2d9c26990d9b019580c8d3fc8d0325221bffc3175",
+      "bytes": 1337,
+      "retained_as": "official-sources.md",
+      "source_line_ranges": [
+        [
+          1,
+          64
+        ]
+      ],
+      "retention": "verbatim excerpts; sha256 identifies original downloaded body"
+    },
+    {
+      "file": "chainlink-btc-catalog.html",
+      "url": "https://data.chain.link/streams/btc-usd-twap-60s-streams",
+      "final_url": "https://data.chain.link/streams/btc-usd-twap-60s-streams",
+      "checked_at_utc": "2026-11-30T04:46:54.440050+00:00",
+      "status": 429,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 04:46:55 GMT",
+        "content-type": "text/html; charset=utf-8"
+      },
+      "sha256": "80f60191bfc8f89aa1461c18e5b3ba6648646ca11b7b08f1e821296e894aea5d",
+      "bytes": 25117,
+      "retention": "transport metadata and original body hash only; unrelated payload, challenge body or discovery response omitted"
+    },
+    {
+      "file": "chainlink-eth-catalog.html",
+      "url": "https://data.chain.link/streams/eth-usd-twap-60s-streams",
+      "final_url": "https://data.chain.link/streams/eth-usd-twap-60s-streams",
+      "checked_at_utc": "2026-11-30T04:46:54.440307+00:00",
+      "status": 429,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 04:46:55 GMT",
+        "content-type": "text/html; charset=utf-8"
+      },
+      "sha256": "7eed1e04670609d57e6b5b50c9d9a56bfaf514d0c011d03f0c0f209ea08a48be",
+      "bytes": 25117,
+      "retention": "transport metadata and original body hash only; unrelated payload, challenge body or discovery response omitted"
+    },
+    {
+      "file": "chainlink-sol-catalog.html",
+      "url": "https://data.chain.link/streams/sol-usd-twap-60s-streams",
+      "final_url": "https://data.chain.link/streams/sol-usd-twap-60s-streams",
+      "checked_at_utc": "2026-11-30T04:46:54.440370+00:00",
+      "status": 429,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 04:46:55 GMT",
+        "content-type": "text/html; charset=utf-8"
+      },
+      "sha256": "72b7e332f77be1966ea1d41d66b5f399bff1dc2f39ad4cdbc0acb8294f559bf2",
+      "bytes": 25117,
+      "retention": "transport metadata and original body hash only; unrelated payload, challenge body or discovery response omitted"
+    },
+    {
+      "file": "chainlink-xrp-catalog.html",
+      "url": "https://data.chain.link/streams/xrp-usd-twap-60s-streams",
+      "final_url": "https://data.chain.link/streams/xrp-usd-twap-60s-streams",
+      "checked_at_utc": "2026-11-30T04:46:54.440430+00:00",
+      "status": 429,
+      "headers": {
+        "date": "Mon, 30 Nov 2026 04:46:55 GMT",
+        "content-type": "text/html; charset=utf-8"
+      },
+      "sha256": "13c5072634b8c35c8c92abe9bd732c51bb6245405c3f678eeeb8ecc6152cb2ae",
+      "bytes": 25117,
+      "retention": "transport metadata and original body hash only; unrelated payload, challenge body or discovery response omitted"
+    }
+  ]
+}
