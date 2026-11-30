@@ -1,0 +1,29 @@
+go: downloading modernc.org/sqlite v1.41.0
+go: downloading github.com/shopspring/decimal v1.4.0
+go: downloading github.com/Danny-Dasilva/CycleTLS/cycletls v1.0.30
+go: downloading github.com/ethereum/go-ethereum v1.16.7
+go: downloading github.com/refraction-networking/utls v1.8.0
+go: downloading golang.org/x/crypto v0.41.0
+go: downloading golang.org/x/sync v0.19.0
+# Polymarket15MinsCryptoArbitrageTool/api
+internal/database/sqlite.go:12:2: module lookup disabled by GOPROXY=off
+# Polymarket15MinsCryptoArbitrageTool/api
+src/order/eip712/constants.go:4:2: module lookup disabled by GOPROXY=off
+# Polymarket15MinsCryptoArbitrageTool/api
+src/order/eip712/eip712.go:8:2: module lookup disabled by GOPROXY=off
+# Polymarket15MinsCryptoArbitrageTool/api
+src/order/eip712/constants.go:5:2: module lookup disabled by GOPROXY=off
+# Polymarket15MinsCryptoArbitrageTool/api
+src/clob_order.go:21:2: module lookup disabled by GOPROXY=off
+# Polymarket15MinsCryptoArbitrageTool/api
+src/redeem.go:29:2: module lookup disabled by GOPROXY=off
+# Polymarket15MinsCryptoArbitrageTool/api
+src/utls_dialer.go:13:2: module lookup disabled by GOPROXY=off
+# Polymarket15MinsCryptoArbitrageTool/api
+src/clob_order.go:24:2: module lookup disabled by GOPROXY=off
+# Polymarket15MinsCryptoArbitrageTool/api
+src/redeem.go:30:2: module lookup disabled by GOPROXY=off
+# Polymarket15MinsCryptoArbitrageTool/api
+src/clob_order.go:25:2: module lookup disabled by GOPROXY=off
+FAIL	Polymarket15MinsCryptoArbitrageTool/api [setup failed]
+FAIL

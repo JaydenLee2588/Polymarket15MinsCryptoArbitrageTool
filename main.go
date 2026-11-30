@@ -153,9 +153,7 @@ func main() {
 	})
 
 	// 启动 HTTP 服务器
-	host := getEnv("HOST", "0.0.0.0")
-	port := getEnv("PORT", "8090")
-	addr := fmt.Sprintf("%s:%s", host, port)
+	addr := httpListenAddress()
 
 	srv := &http.Server{
 		Addr:    addr,
@@ -233,4 +231,9 @@ func getEnv(key, defaultVal string) string {
 		return val
 	}
 	return defaultVal
+}
+
+// httpListenAddress defaults to loopback; an explicit HOST can override it.
+func httpListenAddress() string {
+	return fmt.Sprintf("%s:%s", getEnv("HOST", "127.0.0.1"), getEnv("PORT", "8090"))
 }

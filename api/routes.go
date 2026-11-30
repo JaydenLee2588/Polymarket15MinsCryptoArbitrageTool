@@ -24,7 +24,7 @@ func RegisterRoutes(mux *http.ServeMux) {
 	mux.HandleFunc("/api/v1/sim-stop-trading", RequireOperationCode(StopCopyTradingHandler))
 
 	// 数据管理接口 - 清空交易记录
-	mux.HandleFunc("/api/v1/trades", DeleteTradesHandler)
+	mux.HandleFunc("/api/v1/trades", RequireOperationCode(DeleteTradesHandler))
 
 	// 配置管理接口
 	mux.HandleFunc("/api/v1/config", ConfigHandler)              // GET (无需操作码) / PUT (需要操作码)

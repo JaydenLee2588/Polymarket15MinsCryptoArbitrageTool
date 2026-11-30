@@ -1,0 +1,3 @@
+Former operation-code literal in tracked Go source: PASS (0 matches)
+Example loopback host and empty operation-code placeholder: PASS
+go.mod / go.sum unchanged: PASS
