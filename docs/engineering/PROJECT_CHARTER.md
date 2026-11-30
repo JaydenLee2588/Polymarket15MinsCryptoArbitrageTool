@@ -1,4 +1,6 @@
 # Polymarket Quantitative System Engineering — V3.0
+
+> 2026-11-30 负责人决策：开发、调试及当前工程验证采用 [macOS Native-first](DEC_ENV_001_MACOS_NATIVE_FIRST.md)，优先于本文旧 Docker 环境建议。P-04 (#57) 实施本机验证；生产环境未决定。当前 Codex 实施、ChatGPT 独立审核、负责人批准。
 2026-11-29：负责人传达目标调整，交付优先，取代 V2.0 的 Learning First。历史章程及实验记录保留在 Git 历史中。
 
 ## 目标与优先级
