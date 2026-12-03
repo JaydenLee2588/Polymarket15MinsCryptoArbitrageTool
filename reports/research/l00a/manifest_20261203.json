@@ -1,0 +1,65 @@
+{
+  "data_dir": "data/polybolt (local only, not committed)",
+  "files": [
+    {
+      "file": "20261130_ticks.csv",
+      "bytes": 45026858,
+      "sha256": "66fe09498538dee9701c37a84b8ee2d372691519ac3e9efe2e7426ae23e16fef",
+      "state": "closed"
+    },
+    {
+      "file": "20261201_ticks.csv",
+      "bytes": 72537757,
+      "sha256": "e8db58f3c19f20211804dee50aff7a32bdacaf6c5736d046be5e5af342cfd846",
+      "state": "closed"
+    },
+    {
+      "file": "20261202_ticks.csv",
+      "bytes": 72532295,
+      "sha256": "645226a82981189e375afe62c81bbaf8cb093fc033211db77afa6e6c51939174",
+      "state": "closed"
+    },
+    {
+      "file": "20261203_ticks.csv",
+      "bytes_prefix": 27761619,
+      "sha256_prefix": "61479c0ef15ba77dd8ea22f44ec1dd95d2e51aaad1702dc111380abaebf5c87c",
+      "state": "open (consistent copy, complete-line prefix)"
+    }
+  ],
+  "code_sha": "ad811eed428553719c9131bb6e78063cc8e9b883",
+  "protocol_sha256": "55cdd3a7ee032b0cb0c93613505fa5e386b060d71029ca5a84de834731e0fce5",
+  "payload_ts_range_utc": {
+    "price.crypto/btcusd": [
+      "2026-11-30T09:02:20Z",
+      "2026-12-03T09:09:31Z"
+    ],
+    "price.crypto/ethusd": [
+      "2026-11-30T09:02:20Z",
+      "2026-12-03T09:09:31Z"
+    ],
+    "price.crypto/solusd": [
+      "2026-11-30T09:02:20Z",
+      "2026-12-03T09:09:31Z"
+    ],
+    "price.crypto/xrpusd": [
+      "2026-11-30T09:02:20Z",
+      "2026-12-03T09:09:31Z"
+    ],
+    "price.crypto.twap/btcusd": [
+      "2026-11-30T09:02:20Z",
+      "2026-12-03T09:09:30Z"
+    ],
+    "price.crypto.twap/ethusd": [
+      "2026-11-30T09:02:20Z",
+      "2026-12-03T09:09:30Z"
+    ],
+    "price.crypto.twap/solusd": [
+      "2026-11-30T09:02:20Z",
+      "2026-12-03T09:09:30Z"
+    ],
+    "price.crypto.twap/xrpusd": [
+      "2026-11-30T09:02:20Z",
+      "2026-12-03T09:09:30Z"
+    ]
+  }
+}
