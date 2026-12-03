@@ -32,6 +32,7 @@ def fmt(x, nd=3):
 
 
 _DAY_CACHE: dict = {}
+LATE_THR_MS = 5000  # 运行时由 main() 用协议 grid.stale_tolerance_s 覆盖
 
 
 def fday(ms: int) -> str:
@@ -146,6 +147,20 @@ def analyze(series: dict, symbols, channels):
                             k += 1
                         bf.append((c.ts[js[a]], c.ts[js[k]], k - a + 1))
                     k += 1
+                # 迟到段：实时行接收延迟 > 陈旧容差（协议 grid.stale_tolerance_s）的连续秒段
+                thr = LATE_THR_MS
+                late = []
+                k = 0
+                while k < len(js):
+                    j = js[k]
+                    if not c.snap[j] and c.recv[j] - c.ts[j] > thr:
+                        a, mx = k, c.recv[j] - c.ts[j]
+                        while (k + 1 < len(js) and not c.snap[js[k + 1]]
+                               and c.recv[js[k + 1]] - c.ts[js[k + 1]] > thr):
+                            k += 1
+                            mx = max(mx, c.recv[js[k]] - c.ts[js[k]])
+                        late.append((c.ts[js[a]], c.ts[js[k]], k - a + 1, mx / 1000))
+                    k += 1
                 pd = per_day[d]
                 digits = sorted(pd.get("_digits") or [])
                 res[(ch, sym, d)] = {
@@ -162,6 +177,7 @@ def analyze(series: dict, symbols, channels):
                     "row_iv": row_iv, "chg_iv": chg_iv, "lat": lat,
                     "snap_rows": pd["snap_rows"], "snap_share": pd["snap_rows"] / pd["rows"],
                     "backfill": bf,
+                    "late": late,
                     "env_ne": pd["env_ts_ne_payload_ts_live"],
                     "nonpos": pd["nonpositive_value"],
                     "digits_max": digits[-1] if digits else None,
@@ -342,6 +358,25 @@ def render(p, res, seq_stats, seq_dec, manifest, args, code_sha):
                 for b in (r["backfill"] if r else []):
                     w(f"| {d} | {ch} | {sym} | {ms_to_iso(b[0])} | {ms_to_iso(b[1])} | {b[2]} |")
     w("")
+    w("## 6b. 迟到段（实时行接收延迟 > 陈旧容差 τ）")
+    w("")
+    w(f"τ = {p['grid']['stale_tolerance_s']} 秒（协议 grid.stale_tolerance_s）。这些秒的数据**没有缺口**（覆盖率不受影响），"
+      "但在实时环境中晚于 τ 到达：若决策时刻 T 落在段内，按严格因果规则（recv_ms ≤ T）该时刻附近的网格点会缺报。"
+      "同一时段若四个币同时出现，指向本机或连接层面的停顿（如系统休眠、网络卡顿），而非单一行情源。")
+    w("")
+    w("| 日 | 频道 | 币 | 起(UTC, payload) | 止(UTC, payload) | 秒数 | 最大延迟(秒) |")
+    w("|---|---|---|---|---|---:|---:|")
+    anyl = False
+    for d in days:
+        for ch in chs:
+            for sym in syms:
+                r = res.get((ch, sym, d))
+                for b in (r["late"] if r else []):
+                    anyl = True
+                    w(f"| {d} | {ch} | {sym} | {ms_to_iso(b[0])} | {ms_to_iso(b[1])} | {b[2]} | {b[3]:.3f} |")
+    if not anyl:
+        w("| — | — | — | 无 | 无 | 0 | — |")
+    w("")
     w("## 7. 字段完整性与取值核查")
     w("")
     w("| 日 | 频道 | 币 | 空字段计数 | 解析失败行 | window_seconds 取值 | source 取值 | 实时行 env_ts≠payload_ts | value≤0 | value 有效数字 P50/max | dup 标志与重算不一致 |")
@@ -403,6 +438,8 @@ def main():
 
     p = load_params(args.protocol)
     dq = p["dq"]
+    global LATE_THR_MS
+    LATE_THR_MS = p["grid"]["stale_tolerance_s"] * 1000
     paths = [(os.path.join(args.data_dir, f"{d}_ticks.csv"), None) for d in dq["closed_files"]]
     if args.open_copy:
         paths.append((args.open_copy, None))
