@@ -31,3 +31,8 @@ logs/
 
 # Disposable local verification evidence
 .local-ci/
+
+# ops: machine-specific backup target and watchdog log (never commit)
+scripts/ops/backup.local.env
+scripts/ops/watch.log
+scripts/ops/*.launchd.log
