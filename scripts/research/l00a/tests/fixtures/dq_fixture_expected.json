@@ -1,0 +1,14 @@
+{
+  "rows": 340,
+  "uniq": 290,
+  "expected": 300,
+  "gap_lengths": [
+    10
+  ],
+  "out_of_order": 1,
+  "dup_ts_rows": 50,
+  "backfill_lengths": [
+    30
+  ],
+  "dup_flag_mismatch": 1
+}
